@@ -1,0 +1,170 @@
+{
+  "total_duration": 118.088,
+  "lead_in": 1.0,
+  "tail_out": 2.5,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "The oldest wedding in Indian history was not between two humans.",
+      "vo": "The oldest wedding in Indian history was not between two humans.",
+      "start": 1.0,
+      "end": 5.618,
+      "duration": 4.618
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "The bride was the daughter of the Sun. The groom... was the Moon.",
+      "vo": "The bride was the daughter of the Sun. The groom... was the Moon.",
+      "start": 6.418,
+      "end": 10.583,
+      "duration": 4.165
+    },
+    {
+      "id": 3,
+      "scene": "T01_hook",
+      "caption": "And three thousand years later, the words of that wedding are still spoken at Hindu weddings today.",
+      "vo": "And three thousand years later, the words of that wedding are still spoken at Hindu weddings today.",
+      "start": 11.383,
+      "end": 17.778,
+      "duration": 6.395
+    },
+    {
+      "id": 4,
+      "scene": "T02_today",
+      "caption": "Today, India has one of the lowest divorce rates in the world.",
+      "vo": "Today, India has one of the lowest divorce rates in the world.",
+      "start": 18.978,
+      "end": 23.431,
+      "duration": 4.453
+    },
+    {
+      "id": 5,
+      "scene": "T02_today",
+      "caption": "In most of the world, two people fall in love, and then they marry.",
+      "vo": "In most of the world, two people fall in love, and then they marry.",
+      "start": 24.231,
+      "end": 28.622,
+      "duration": 4.391
+    },
+    {
+      "id": 6,
+      "scene": "T02_today",
+      "caption": "In India, for centuries, it worked the other way around. You married first. Love came later.",
+      "vo": "In India, for centuries, it worked the other way around. You married first. Love came later.",
+      "start": 29.422,
+      "end": 36.065,
+      "duration": 6.643
+    },
+    {
+      "id": 7,
+      "scene": "T02_today",
+      "caption": "So who wrote these rules? And is it love... or pressure?",
+      "vo": "So who wrote these rules? And is it love... or pressure?",
+      "start": 36.865,
+      "end": 40.76,
+      "duration": 3.895
+    },
+    {
+      "id": 8,
+      "scene": "T03_veda",
+      "caption": "To find out, we go back to that first wedding. A song older than Rome. Older than the Buddha.",
+      "vo": "To find out, we go back to that first wedding. A song older than Rome. Older than the Buddha.",
+      "start": 41.96,
+      "end": 48.465,
+      "duration": 6.505
+    },
+    {
+      "id": 9,
+      "scene": "T03_veda",
+      "caption": "Three thousand years ago, in the land of seven rivers, poets composed the Rig Veda.",
+      "vo": "Three thousand years ago, in the land of seven rivers, poets composed the Rig Veda.",
+      "start": 49.265,
+      "end": 55.106,
+      "duration": 5.842
+    },
+    {
+      "id": 10,
+      "scene": "T03_veda",
+      "caption": "Most of it praises gods of storm, fire and sky. But one hymn is a wedding song.",
+      "vo": "Most of it praises gods of storm, fire and sky. But one hymn is a wedding song.",
+      "start": 55.906,
+      "end": 62.226,
+      "duration": 6.32
+    },
+    {
+      "id": 11,
+      "scene": "T03_veda",
+      "caption": "In it, the Sun's daughter rides to her groom. Her chariot is her own mind. Its canopy... the sky.",
+      "vo": "In it, the Sun's daughter rides to her groom. Her chariot is her own mind. Its canopy... the sky.",
+      "start": 63.026,
+      "end": 70.161,
+      "duration": 7.135
+    },
+    {
+      "id": 12,
+      "scene": "T04_fire",
+      "caption": "In that wedding, one guest mattered more than anyone. Not the priest. Not the parents. Fire.",
+      "vo": "In that wedding, one guest mattered more than anyone. Not the priest. Not the parents. Fire.",
+      "start": 71.361,
+      "end": 77.474,
+      "duration": 6.113
+    },
+    {
+      "id": 13,
+      "scene": "T04_fire",
+      "caption": "Agni carried messages to the gods. So any promise made before him... reached heaven.",
+      "vo": "Agni carried messages to the gods. So any promise made before him... reached heaven.",
+      "start": 78.274,
+      "end": 83.913,
+      "duration": 5.639
+    },
+    {
+      "id": 14,
+      "scene": "T04_fire",
+      "caption": "That is why the couple walks around the fire, and takes seven steps. Saptapadi.",
+      "vo": "That is why the couple walks around the fire, and takes seven steps. Saptapadi.",
+      "start": 84.713,
+      "end": 90.237,
+      "duration": 5.524
+    },
+    {
+      "id": 15,
+      "scene": "T05_vows",
+      "caption": "Each step is one vow. Food. Strength. Wealth. Happiness.",
+      "vo": "Each step is one vow. Food. Strength. Wealth. Happiness.",
+      "start": 91.437,
+      "end": 95.878,
+      "duration": 4.441
+    },
+    {
+      "id": 16,
+      "scene": "T05_vows",
+      "caption": "Children. The seasons of life. And the last one... friendship.",
+      "vo": "Children. The seasons of life. And the last one... friendship.",
+      "start": 96.678,
+      "end": 100.984,
+      "duration": 4.306
+    },
+    {
+      "id": 17,
+      "scene": "T05_vows",
+      "caption": "No signature. No ring. Seven steps, and the marriage is sealed.",
+      "vo": "No signature. No ring. Seven steps, and the marriage is sealed.",
+      "start": 101.784,
+      "end": 106.552,
+      "duration": 4.768
+    },
+    {
+      "id": 18,
+      "scene": "T06_end",
+      "caption": "But this was only one way to marry. Ancient India had eight. One was a love marriage. And one... was kidnapping.",
+      "vo": "But this was only one way to marry. Ancient India had eight. One was a love marriage. And one... was kidnapping.",
+      "start": 107.752,
+      "end": 115.588,
+      "duration": 7.837
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Manava-nyaya-sastra-tika (Manu law commentary), palm leaf, 1407 CE",
+   "kind": "doc",
+   "commons": "File:1407 CE, Manava-nyaya-sastra-tika Hindu law text and commentary, palm leaf manuscript, Sanskrit, Bhujimol script, Malla kingdom.jpg",
+   "file": "P01_1407_CE_Manava_nyaya_sastra_tika_Hindu_law_text_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:1407_CE,_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary,_palm_leaf_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg",
+   "credit": "Ms Sarah Welch",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-10-29",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Madri, Raja Ravi Varma print, 1910s",
+   "kind": "color",
+   "commons": "File:Madri - Raja Ravi Varma Print.jpg",
+   "file": "P02_Madri_Raja_Ravi_Varma_Print.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Madri_-_Raja_Ravi_Varma_Print.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1910s",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Shakuntala, Raja Ravi Varma, 1898",
+   "kind": "color",
+   "commons": "File:Raja Ravi Varma - Mahabharata - Shakuntala.jpg",
+   "file": "P03_Raja_Ravi_Varma_Mahabharata_Shakuntala.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Mahabharata_-_Shakuntala.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1898date QS:P571,+1898-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Subhadra drives a chariot away from Dwarka with Arjuna, c.1895 print",
+   "kind": "color",
+   "commons": "File:Subhadra, the half sister of Krishna, drives a chariot away from Dwarka with Arjuna and Krishna inside.jpg",
+   "file": "P04_Subhadra_the_half_sister_of_Krishna_drives_a_cha.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Subhadra,_the_half_sister_of_Krishna,_drives_a_chariot_away_from_Dwarka_with_Arjuna_and_Krishna_inside.jpg",
+   "credit": "https://www.britishmuseum.org/collection/object/A_2003-1022-0-60",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "circa 1895date QS:P,+1895-00-00T00:00:00Z/9,P1480,Q5727902",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Bhishma's Resolve, Raja Ravi Varma, 1907",
+   "kind": "color",
+   "commons": "File:Bhishma's Resolve - Raja Ravi Varma.jpg",
+   "file": "P05_Bhishma_s_Resolve_Raja_Ravi_Varma.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bhishma%27s_Resolve_-_Raja_Ravi_Varma.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1907",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Rama breaking the bow at Sita's swayamvara, Raja Ravi Varma",
+   "kind": "color",
+   "commons": "File:Ravi Varma-Rama-breaking-bow.jpg",
+   "file": "P06_Ravi_Varma_Rama_breaking_bow.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Rama-breaking-bow.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Unknown date",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Damayanti talking with the royal swan about Nala, Raja Ravi Varma, 1899",
+   "kind": "color",
+   "commons": "File:Ravi Varma-Princess Damayanthi talking with Royal Swan about Nala.jpg",
+   "file": "P07_Ravi_Varma_Princess_Damayanthi_talking_with_Roya.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Princess_Damayanthi_talking_with_Royal_Swan_about_Nala.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1899date QS:P571,+1899-00-00T00:00:00Z/9",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

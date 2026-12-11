@@ -1,0 +1,138 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI Black,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
+Style: Big,Segoe UI Black,190,&H0050C8F6,&H0050C8F6,&H00101010,&H96000000,0,0,0,0,100,100,2,0,1,9,5,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.14,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THE{\r} POTATO,
+Dialogue: 0,0:00:00.14,0:00:00.56,Cap,,0,0,0,,{\an5\pos(540,1480)}THE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}POTATO,{\r}
+Dialogue: 0,0:00:00.56,0:00:00.74,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}TOMATO{\r} AND CHILLI
+Dialogue: 0,0:00:00.74,0:00:01.08,Cap,,0,0,0,,{\an5\pos(540,1480)}TOMATO {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}AND{\r} CHILLI
+Dialogue: 0,0:00:01.08,0:00:01.30,Cap,,0,0,0,,{\an5\pos(540,1480)}TOMATO AND {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r}
+Dialogue: 0,0:00:01.30,0:00:01.70,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ON{\r} YOUR PLATE?
+Dialogue: 0,0:00:01.70,0:00:01.84,Cap,,0,0,0,,{\an5\pos(540,1480)}ON {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}YOUR{\r} PLATE?
+Dialogue: 0,0:00:01.84,0:00:02.54,Cap,,0,0,0,,{\an5\pos(540,1480)}ON YOUR {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PLATE?{\r}
+Dialogue: 0,0:00:02.74,0:00:02.82,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}NOT{\r} INDIAN.
+Dialogue: 0,0:00:02.82,0:00:03.52,Cap,,0,0,0,,{\an5\pos(540,1480)}NOT {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}INDIAN.{\r}
+Dialogue: 0,0:00:03.82,0:00:04.02,Cap,,0,0,0,,{\an5\pos(540,1480)}INDIA {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}GROWS{\r} THE
+Dialogue: 0,0:00:04.02,0:00:04.30,Cap,,0,0,0,,{\an5\pos(540,1480)}INDIA GROWS {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THE{\r}
+Dialogue: 0,0:00:04.30,0:00:04.50,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}MOST{\r} DRIED CHILLI
+Dialogue: 0,0:00:04.50,0:00:04.80,Cap,,0,0,0,,{\an5\pos(540,1480)}MOST {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}DRIED{\r} CHILLI
+Dialogue: 0,0:00:04.80,0:00:05.04,Cap,,0,0,0,,{\an5\pos(540,1480)}MOST DRIED {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r}
+Dialogue: 0,0:00:05.04,0:00:05.30,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ON{\r} EARTH.
+Dialogue: 0,0:00:05.30,0:00:06.02,Cap,,0,0,0,,{\an5\pos(540,1480)}ON {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}EARTH.{\r}
+Dialogue: 0,0:00:06.02,0:00:06.22,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}YET{\r} CHILLI ISN'T
+Dialogue: 0,0:00:06.22,0:00:06.48,Cap,,0,0,0,,{\an5\pos(540,1480)}YET {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r} ISN'T
+Dialogue: 0,0:00:06.48,0:00:06.96,Cap,,0,0,0,,{\an5\pos(540,1480)}YET CHILLI {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ISN'T{\r}
+Dialogue: 0,0:00:06.96,0:00:07.66,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}INDIAN.{\r}
+Dialogue: 0,0:00:07.84,0:00:07.90,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}SO{\r} HOW DID
+Dialogue: 0,0:00:07.90,0:00:08.06,Cap,,0,0,0,,{\an5\pos(540,1480)}SO {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}HOW{\r} DID
+Dialogue: 0,0:00:08.06,0:00:08.18,Cap,,0,0,0,,{\an5\pos(540,1480)}SO HOW {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}DID{\r}
+Dialogue: 0,0:00:08.18,0:00:08.32,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THEY{\r} REACH YOUR
+Dialogue: 0,0:00:08.32,0:00:08.60,Cap,,0,0,0,,{\an5\pos(540,1480)}THEY {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}REACH{\r} YOUR
+Dialogue: 0,0:00:08.60,0:00:09.06,Cap,,0,0,0,,{\an5\pos(540,1480)}THEY REACH {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}YOUR{\r}
+Dialogue: 0,0:00:09.06,0:00:09.80,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PLATE?{\r}
+Dialogue: 0,0:00:09.88,0:00:09.96,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ALL{\r} THREE CAME
+Dialogue: 0,0:00:09.96,0:00:10.16,Cap,,0,0,0,,{\an5\pos(540,1480)}ALL {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THREE{\r} CAME
+Dialogue: 0,0:00:10.16,0:00:10.42,Cap,,0,0,0,,{\an5\pos(540,1480)}ALL THREE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CAME{\r}
+Dialogue: 0,0:00:10.42,0:00:10.76,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}FROM{\r} THE AMERICAS.
+Dialogue: 0,0:00:10.76,0:00:10.98,Cap,,0,0,0,,{\an5\pos(540,1480)}FROM {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THE{\r} AMERICAS.
+Dialogue: 0,0:00:10.98,0:00:11.80,Cap,,0,0,0,,{\an5\pos(540,1480)}FROM THE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}AMERICAS.{\r}
+Dialogue: 0,0:00:12.06,0:00:12.08,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WE{\r} CALLED TOMATO
+Dialogue: 0,0:00:12.08,0:00:12.48,Cap,,0,0,0,,{\an5\pos(540,1480)}WE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CALLED{\r} TOMATO
+Dialogue: 0,0:00:12.48,0:00:12.74,Cap,,0,0,0,,{\an5\pos(540,1480)}WE CALLED {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}TOMATO{\r}
+Dialogue: 0,0:00:12.74,0:00:13.83,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}VILAYATI{\r} BAINGAN,
+Dialogue: 0,0:00:13.83,0:00:14.78,Cap,,0,0,0,,{\an5\pos(540,1480)}VILAYATI {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BAINGAN,{\r}
+Dialogue: 0,0:00:14.78,0:00:14.82,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THE{\r} FOREIGN BRINJAL.
+Dialogue: 0,0:00:14.82,0:00:15.12,Cap,,0,0,0,,{\an5\pos(540,1480)}THE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}FOREIGN{\r} BRINJAL.
+Dialogue: 0,0:00:15.12,0:00:16.22,Cap,,0,0,0,,{\an5\pos(540,1480)}THE FOREIGN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BRINJAL.{\r}
+Dialogue: 0,0:00:16.24,0:00:16.32,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THEN{\r} BRITISH RULE
+Dialogue: 0,0:00:16.32,0:00:16.58,Cap,,0,0,0,,{\an5\pos(540,1480)}THEN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BRITISH{\r} RULE
+Dialogue: 0,0:00:16.58,0:00:16.84,Cap,,0,0,0,,{\an5\pos(540,1480)}THEN BRITISH {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}RULE{\r}
+Dialogue: 0,0:00:16.84,0:00:17.38,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}SPREAD{\r} POTATO FARMING
+Dialogue: 0,0:00:17.38,0:00:17.76,Cap,,0,0,0,,{\an5\pos(540,1480)}SPREAD {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}POTATO{\r} FARMING
+Dialogue: 0,0:00:17.76,0:00:18.10,Cap,,0,0,0,,{\an5\pos(540,1480)}SPREAD POTATO {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}FARMING{\r}
+Dialogue: 0,0:00:18.10,0:00:18.52,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ACROSS{\r} INDIA.
+Dialogue: 0,0:00:18.52,0:00:19.55,Cap,,0,0,0,,{\an5\pos(540,1480)}ACROSS {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}INDIA.{\r}
+Dialogue: 0,0:00:19.55,0:00:19.70,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r} CAME AFTER
+Dialogue: 0,0:00:19.70,0:00:19.96,Cap,,0,0,0,,{\an5\pos(540,1480)}CHILLI {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CAME{\r} AFTER
+Dialogue: 0,0:00:19.96,0:00:20.20,Cap,,0,0,0,,{\an5\pos(540,1480)}CHILLI CAME {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}AFTER{\r}
+Dialogue: 0,0:00:20.20,0:00:21.68,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}1498,{\r}
+Dialogue: 0,0:00:21.74,0:00:21.98,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WHEN{\r} PORTUGUESE SHIPS
+Dialogue: 0,0:00:21.98,0:00:22.28,Cap,,0,0,0,,{\an5\pos(540,1480)}WHEN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PORTUGUESE{\r} SHIPS
+Dialogue: 0,0:00:22.28,0:00:22.78,Cap,,0,0,0,,{\an5\pos(540,1480)}WHEN PORTUGUESE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}SHIPS{\r}
+Dialogue: 0,0:00:22.78,0:00:23.22,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}REACHED{\r} KERALA.
+Dialogue: 0,0:00:23.22,0:00:24.14,Cap,,0,0,0,,{\an5\pos(540,1480)}REACHED {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}KERALA.{\r}
+Dialogue: 0,0:00:24.44,0:00:24.52,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WITHIN{\r} DECADES,
+Dialogue: 0,0:00:24.52,0:00:24.88,Cap,,0,0,0,,{\an5\pos(540,1480)}WITHIN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}DECADES,{\r}
+Dialogue: 0,0:00:24.88,0:00:25.50,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r} WAS GROWING
+Dialogue: 0,0:00:25.50,0:00:25.76,Cap,,0,0,0,,{\an5\pos(540,1480)}CHILLI {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WAS{\r} GROWING
+Dialogue: 0,0:00:25.76,0:00:26.06,Cap,,0,0,0,,{\an5\pos(540,1480)}CHILLI WAS {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}GROWING{\r}
+Dialogue: 0,0:00:26.06,0:00:26.46,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}IN{\r} PORTUGUESE GOA.
+Dialogue: 0,0:00:26.46,0:00:26.84,Cap,,0,0,0,,{\an5\pos(540,1480)}IN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PORTUGUESE{\r} GOA.
+Dialogue: 0,0:00:26.84,0:00:27.38,Cap,,0,0,0,,{\an5\pos(540,1480)}IN PORTUGUESE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}GOA.{\r}
+Dialogue: 0,0:00:27.38,0:00:27.88,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BEFORE{\r} THAT,
+Dialogue: 0,0:00:27.88,0:00:28.58,Cap,,0,0,0,,{\an5\pos(540,1480)}BEFORE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THAT,{\r}
+Dialogue: 0,0:00:28.58,0:00:29.06,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}INDIA'S{\r} HEAT CAME
+Dialogue: 0,0:00:29.06,0:00:29.26,Cap,,0,0,0,,{\an5\pos(540,1480)}INDIA'S {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}HEAT{\r} CAME
+Dialogue: 0,0:00:29.26,0:00:29.60,Cap,,0,0,0,,{\an5\pos(540,1480)}INDIA'S HEAT {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CAME{\r}
+Dialogue: 0,0:00:29.60,0:00:30.30,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}MOSTLY{\r} FROM PEPPER.
+Dialogue: 0,0:00:30.30,0:00:30.72,Cap,,0,0,0,,{\an5\pos(540,1480)}MOSTLY {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}FROM{\r} PEPPER.
+Dialogue: 0,0:00:30.72,0:00:31.44,Cap,,0,0,0,,{\an5\pos(540,1480)}MOSTLY FROM {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PEPPER.{\r}
+Dialogue: 0,0:00:31.62,0:00:31.64,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}EVEN{\r} MIRCH COMES
+Dialogue: 0,0:00:31.64,0:00:31.84,Cap,,0,0,0,,{\an5\pos(540,1480)}EVEN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}MIRCH{\r} COMES
+Dialogue: 0,0:00:31.84,0:00:32.12,Cap,,0,0,0,,{\an5\pos(540,1480)}EVEN MIRCH {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}COMES{\r}
+Dialogue: 0,0:00:32.12,0:00:32.42,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}FROM{\r} MARICH,
+Dialogue: 0,0:00:32.42,0:00:33.02,Cap,,0,0,0,,{\an5\pos(540,1480)}FROM {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}MARICH,{\r}
+Dialogue: 0,0:00:33.02,0:00:33.20,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}MEANING{\r} BLACK PEPPER.
+Dialogue: 0,0:00:33.20,0:00:33.50,Cap,,0,0,0,,{\an5\pos(540,1480)}MEANING {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BLACK{\r} PEPPER.
+Dialogue: 0,0:00:33.50,0:00:34.30,Cap,,0,0,0,,{\an5\pos(540,1480)}MEANING BLACK {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PEPPER.{\r}
+Dialogue: 0,0:00:34.36,0:00:34.46,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WHY{\r} DID CHILLI
+Dialogue: 0,0:00:34.46,0:00:34.70,Cap,,0,0,0,,{\an5\pos(540,1480)}WHY {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}DID{\r} CHILLI
+Dialogue: 0,0:00:34.70,0:00:34.94,Cap,,0,0,0,,{\an5\pos(540,1480)}WHY DID {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r}
+Dialogue: 0,0:00:34.94,0:00:35.70,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WIN?{\r}
+Dialogue: 0,0:00:35.70,0:00:35.76,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PEPPER{\r} WAS SO
+Dialogue: 0,0:00:35.76,0:00:36.08,Cap,,0,0,0,,{\an5\pos(540,1480)}PEPPER {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}WAS{\r} SO
+Dialogue: 0,0:00:36.08,0:00:36.28,Cap,,0,0,0,,{\an5\pos(540,1480)}PEPPER WAS {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}SO{\r}
+Dialogue: 0,0:00:36.28,0:00:36.62,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PRECIOUS,{\r}
+Dialogue: 0,0:00:36.62,0:00:37.04,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}IT'S{\r} STILL CALLED
+Dialogue: 0,0:00:37.04,0:00:37.24,Cap,,0,0,0,,{\an5\pos(540,1480)}IT'S {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}STILL{\r} CALLED
+Dialogue: 0,0:00:37.24,0:00:37.52,Cap,,0,0,0,,{\an5\pos(540,1480)}IT'S STILL {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CALLED{\r}
+Dialogue: 0,0:00:37.52,0:00:37.86,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BLACK{\r} GOLD.
+Dialogue: 0,0:00:37.86,0:00:38.64,Cap,,0,0,0,,{\an5\pos(540,1480)}BLACK {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}GOLD.{\r}
+Dialogue: 0,0:00:38.68,0:00:38.72,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}BUT{\r} CHILLI GREW
+Dialogue: 0,0:00:38.72,0:00:38.92,Cap,,0,0,0,,{\an5\pos(540,1480)}BUT {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}CHILLI{\r} GREW
+Dialogue: 0,0:00:38.92,0:00:39.22,Cap,,0,0,0,,{\an5\pos(540,1480)}BUT CHILLI {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}GREW{\r}
+Dialogue: 0,0:00:39.22,0:00:39.54,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}EASILY{\r} ACROSS INDIA.
+Dialogue: 0,0:00:39.54,0:00:39.90,Cap,,0,0,0,,{\an5\pos(540,1480)}EASILY {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ACROSS{\r} INDIA.
+Dialogue: 0,0:00:39.90,0:00:40.74,Cap,,0,0,0,,{\an5\pos(540,1480)}EASILY ACROSS {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}INDIA.{\r}
+Dialogue: 0,0:00:40.80,0:00:40.84,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}SO{\r} EVEN THE
+Dialogue: 0,0:00:40.84,0:00:41.06,Cap,,0,0,0,,{\an5\pos(540,1480)}SO {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}EVEN{\r} THE
+Dialogue: 0,0:00:41.06,0:00:41.22,Cap,,0,0,0,,{\an5\pos(540,1480)}SO EVEN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THE{\r}
+Dialogue: 0,0:00:41.22,0:00:41.44,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}POOR{\r} COULD AFFORD
+Dialogue: 0,0:00:41.44,0:00:41.72,Cap,,0,0,0,,{\an5\pos(540,1480)}POOR {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}COULD{\r} AFFORD
+Dialogue: 0,0:00:41.72,0:00:41.98,Cap,,0,0,0,,{\an5\pos(540,1480)}POOR COULD {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}AFFORD{\r}
+Dialogue: 0,0:00:41.98,0:00:42.34,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THE{\r} HEAT.
+Dialogue: 0,0:00:42.34,0:00:42.98,Cap,,0,0,0,,{\an5\pos(540,1480)}THE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}HEAT.{\r}
+Dialogue: 0,0:00:42.98,0:00:43.18,Cap,,0,0,0,,{\an5\pos(540,1480)}THE {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}HOTTEST{\r} THING
+Dialogue: 0,0:00:43.18,0:00:43.46,Cap,,0,0,0,,{\an5\pos(540,1480)}THE HOTTEST {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}THING{\r}
+Dialogue: 0,0:00:43.46,0:00:43.60,Cap,,0,0,0,,{\an5\pos(540,1480)\fad(60,0)}{\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}ON{\r} YOUR PLATE?
+Dialogue: 0,0:00:43.60,0:00:43.74,Cap,,0,0,0,,{\an5\pos(540,1480)}ON {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}YOUR{\r} PLATE?
+Dialogue: 0,0:00:43.74,0:00:44.44,Cap,,0,0,0,,{\an5\pos(540,1480)}ON YOUR {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}PLATE?{\r}
+Dialogue: 0,0:00:44.66,0:00:45.05,Cap,,0,0,0,,{\an5\pos(540,1480)}AN {\c&H0036D7FF&\fscx100\fscy100\t(0,80,\fscx112\fscy112)\t(80,160,\fscx104\fscy104)}IMMIGRANT.{\r}
+Dialogue: 1,0:00:00.00,0:00:03.58,Big,,0,0,0,,{\an5\pos(540,380)\fs104\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}ALOO, TAMATAR,\N{\c&H002A2AE6&}{\fs150}LAL MIRCH\N{\c&H0050C8F6&}NOT INDIAN
+Dialogue: 1,0:00:03.63,0:00:07.78,Big,,0,0,0,,{\an5\pos(540,380)\fs112\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}#1 DRIED CHILLI\NGROWER: INDIA
+Dialogue: 1,0:00:12.06,0:00:16.18,Big,,0,0,0,,{\an5\pos(540,380)\fs104\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}VILAYATI BAINGAN\N{\c&H0050C8F6&}{s80}= FOREIGN BRINJAL
+Dialogue: 1,0:00:16.23,0:00:19.55,Big,,0,0,0,,{\an5\pos(540,380)\fs112\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}BRITISH RULE
+Dialogue: 1,0:00:27.84,0:00:31.47,Big,,0,0,0,,{\an5\pos(540,380)\fs112\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}BLACK PEPPER
+Dialogue: 1,0:00:31.52,0:00:34.26,Big,,0,0,0,,{\an5\pos(540,380)\fs120\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}MIRCH ← MARICH\N{\c&H0050C8F6&}{\fs70}(BLACK PEPPER)
+Dialogue: 1,0:00:34.31,0:00:35.68,Big,,0,0,0,,{\an5\pos(540,380)\fs190\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}WHY?
+Dialogue: 1,0:00:35.73,0:00:38.63,Big,,0,0,0,,{\an5\pos(540,380)\fs112\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}BLACK GOLD
+Dialogue: 1,0:00:42.98,0:00:45.56,Big,,0,0,0,,{\an5\pos(540,380)\fs150\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}{\c&H002A2AE6&}PASSPORT:\NAMERICAS

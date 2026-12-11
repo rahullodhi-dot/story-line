@@ -1,0 +1,112 @@
+{
+ "total_duration": 45.562,
+ "lead_in": 0.05,
+ "tail_out": 0.15,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "The potato, tomato and chilli on your plate? Not Indian.",
+   "vo": "The potato, tomato and chilli on your plate? Not Indian.",
+   "start": 0.05,
+   "end": 3.332
+  },
+  {
+   "id": 2,
+   "caption": "India grows the most dried chilli on earth. Yet chilli isn't Indian.",
+   "vo": "India grows the most dried chilli on earth. Yet chilli isn't Indian.",
+   "start": 3.582,
+   "end": 7.53
+  },
+  {
+   "id": 3,
+   "caption": "So how did they reach your plate?",
+   "vo": "So how did they reach your plate?",
+   "start": 7.78,
+   "end": 9.573
+  },
+  {
+   "id": 4,
+   "caption": "All three came from the Americas.",
+   "vo": "All three came from the Americas.",
+   "start": 9.823,
+   "end": 11.759
+  },
+  {
+   "id": 5,
+   "caption": "We called tomato vilayati baingan, the foreign brinjal.",
+   "vo": "We called tomato, vilaayati bainggan. The foreign brinjal.",
+   "start": 12.009,
+   "end": 15.93
+  },
+  {
+   "id": 6,
+   "caption": "Then British rule spread potato farming across India.",
+   "vo": "Then British rule spread potato farming across India.",
+   "start": 16.18,
+   "end": 19.299
+  },
+  {
+   "id": 7,
+   "caption": "Chilli came after 1498, when Portuguese ships reached Kerala.",
+   "vo": "Chilli came after fourteen ninety-eight, when Portuguese ships reached Kerala.",
+   "start": 19.549,
+   "end": 24.159
+  },
+  {
+   "id": 8,
+   "caption": "Within decades, chilli was growing in Portuguese Goa.",
+   "vo": "Within decades, chilli was growing in Portuguese Goa.",
+   "start": 24.409,
+   "end": 27.542
+  },
+  {
+   "id": 9,
+   "caption": "Before that, India's heat came mostly from pepper.",
+   "vo": "Before that, India's heat came mostly from pepper.",
+   "start": 27.792,
+   "end": 31.22
+  },
+  {
+   "id": 10,
+   "caption": "Even \"mirch\" comes from marich, meaning black pepper.",
+   "vo": "Even mirch comes from mareech, meaning black pepper.",
+   "start": 31.47,
+   "end": 34.01
+  },
+  {
+   "id": 11,
+   "caption": "Why did chilli win?",
+   "vo": "Why did chilli win?",
+   "start": 34.26,
+   "end": 35.432
+  },
+  {
+   "id": 12,
+   "caption": "Pepper was so precious, it's still called black gold.",
+   "vo": "Pepper was so precious, it's still called black gold.",
+   "start": 35.682,
+   "end": 38.383
+  },
+  {
+   "id": 13,
+   "caption": "But chilli grew easily across India.",
+   "vo": "But chilli grew easily across India.",
+   "start": 38.633,
+   "end": 40.477
+  },
+  {
+   "id": 14,
+   "caption": "So even the poor could afford the heat.",
+   "vo": "So even the poor could afford the heat.",
+   "start": 40.727,
+   "end": 42.676
+  },
+  {
+   "id": 15,
+   "caption": "The hottest thing on your plate? An immigrant.",
+   "vo": "The hottest thing on your plate? An immigrant.",
+   "start": 42.926,
+   "end": 45.412
+  }
+ ]
+}

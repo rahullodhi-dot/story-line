@@ -1,0 +1,165 @@
+{
+ "title": "Marry First, Love Later",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The oldest wedding in Indian history was not between two humans.",
+     "spoken": "The oldest wedding in Indian history was not between two humans.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 2,
+     "text": "The bride was the daughter of the Sun. The groom... was the Moon.",
+     "spoken": "The bride was the daughter of the Sun. The groom... was the Moon.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 3,
+     "text": "And three thousand years later, the words of that wedding are still spoken at Hindu weddings today.",
+     "spoken": "And three thousand years later, the words of that wedding are still spoken at Hindu weddings today.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T02_today",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Today, India has one of the lowest divorce rates in the world.",
+     "spoken": "Today, India has one of the lowest divorce rates in the world.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 5,
+     "text": "In most of the world, two people fall in love, and then they marry.",
+     "spoken": "In most of the world, two people fall in love, and then they marry.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 6,
+     "text": "In India, for centuries, it worked the other way around. You married first. Love came later.",
+     "spoken": "In India, for centuries, it worked the other way around. You married first. Love came later.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 7,
+     "text": "So who wrote these rules? And is it love... or pressure?",
+     "spoken": "So who wrote these rules? And is it love... or pressure?",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T03_veda",
+   "lines": [
+    {
+     "id": 8,
+     "text": "To find out, we go back to that first wedding. A song older than Rome. Older than the Buddha.",
+     "spoken": "To find out, we go back to that first wedding. A song older than Rome. Older than the Buddha.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 9,
+     "text": "Three thousand years ago, in the land of seven rivers, poets composed the Rig Veda.",
+     "spoken": "Three thousand years ago, in the land of seven rivers, poets composed the Rig Veda.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 10,
+     "text": "Most of it praises gods of storm, fire and sky. But one hymn is a wedding song.",
+     "spoken": "Most of it praises gods of storm, fire and sky. But one hymn is a wedding song.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 11,
+     "text": "In it, the Sun's daughter rides to her groom. Her chariot is her own mind. Its canopy... the sky.",
+     "spoken": "In it, the Sun's daughter rides to her groom. Her chariot is her own mind. Its canopy... the sky.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T04_fire",
+   "lines": [
+    {
+     "id": 12,
+     "text": "In that wedding, one guest mattered more than anyone. Not the priest. Not the parents. Fire.",
+     "spoken": "In that wedding, one guest mattered more than anyone. Not the priest. Not the parents. Fire.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 13,
+     "text": "Agni carried messages to the gods. So any promise made before him... reached heaven.",
+     "spoken": "Agni carried messages to the gods. So any promise made before him... reached heaven.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 14,
+     "text": "That is why the couple walks around the fire, and takes seven steps. Saptapadi.",
+     "spoken": "That is why the couple walks around the fire, and takes seven steps. Saptapadi.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T05_vows",
+   "lines": [
+    {
+     "id": 15,
+     "text": "Each step is one vow. Food. Strength. Wealth. Happiness.",
+     "spoken": "Each step is one vow. Food. Strength. Wealth. Happiness.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 16,
+     "text": "Children. The seasons of life. And the last one... friendship.",
+     "spoken": "Children. The seasons of life. And the last one... friendship.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 17,
+     "text": "No signature. No ring. Seven steps, and the marriage is sealed.",
+     "spoken": "No signature. No ring. Seven steps, and the marriage is sealed.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T06_end",
+   "lines": [
+    {
+     "id": 18,
+     "text": "But this was only one way to marry. Ancient India had eight. One was a love marriage. And one... was kidnapping.",
+     "spoken": "But this was only one way to marry. Ancient India had eight. One was a love marriage. And one... was kidnapping.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Rig Veda 10.85 (Surya's wedding hymn), v.10: her mind was the bridal car, the sky its canopy (Griffith).",
+  "Verses of RV 10.85 are recited in Hindu wedding liturgy."
+ ]
+}

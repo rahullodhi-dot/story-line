@@ -1,0 +1,74 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Saptarishi, the seven sages, folio c.1700",
+   "kind": "color",
+   "commons": "File:Saptarishi. The Seven Sages.jpg",
+   "file": "P01_Saptarishi_The_Seven_Sages.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Saptarishi._The_Seven_Sages.jpg",
+   "credit": "Unknown artistUnknown artist",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Circa 1700",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Vishvamitra in meditation, Raja Ravi Varma, 1897",
+   "kind": "color",
+   "commons": "File:Varma - Vishvamitra Meditation.jpg",
+   "file": "P02_Varma_Vishvamitra_Meditation.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Varma_-_Vishvamitra_Meditation.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1897date QS:P571,+1897-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Arjuna and Subhadra, Raja Ravi Varma",
+   "kind": "color",
+   "commons": "File:Arjuna and subhadra.jpg",
+   "file": "P03_Arjuna_and_subhadra.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Arjuna_and_subhadra.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Unknown date",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Reverie, a Keralite lady, Raja Ravi Varma, 1900",
+   "kind": "color",
+   "commons": "File:Raja Ravi Varma, Reverie.jpg",
+   "file": "P04_Raja_Ravi_Varma_Reverie.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Reverie.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1900date QS:P571,+1900-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Nair joint family (taravad) diagram, K. M. Panikkar, 1918",
+   "kind": "doc",
+   "commons": "File:Taravad.gif",
+   "file": "P05_Taravad.gif",
+   "source": "https://commons.wikimedia.org/wiki/File:Taravad.gif",
+   "credit": "K. M. Panikkar",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1918",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "Hindu Marriage Act 1955, s.5(iv): quoted text is real; page typeset in code.",
+  "Special Marriage Act 1954 long title: quoted text is real; page typeset in code."
+ ]
+}

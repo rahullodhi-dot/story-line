@@ -1,0 +1,53 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "R",
+   "caption": "Five rules of Indian marriage that sound unbelievable today.",
+   "vo": "Five rules of Indian marriage that sound unbelievable today.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 2,
+   "scene": "R",
+   "caption": "Number five. Before 1955, a Hindu wife could not divorce her husband. But he could marry again.",
+   "vo": "Number five. Before nineteen fifty-five, a Hindu wife could not divorce her husband. But he could marry again.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 3,
+   "scene": "R",
+   "caption": "Number four. Two strangers with the same gotra? In much of the North, they are brother and sister.",
+   "vo": "Number four. Two strangers with the same gotra? In much of the North, they are brother and sister.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 4,
+   "scene": "R",
+   "caption": "Number three. In the South, many families preferred a cousin. Your mother's brother's daughter was the perfect bride.",
+   "vo": "Number three. In the South, many families preferred a cousin. Your mother's brother's daughter was the perfect bride.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 5,
+   "scene": "R",
+   "caption": "Number two. In Meghalaya, among the Khasis, the youngest daughter inherits the family home. Not the son.",
+   "vo": "Number two. In Meghalaya, among the Khasis, the youngest daughter inherits the family home. Not the son.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 6,
+   "scene": "R",
+   "caption": "Number one. Even today, surveys suggest fewer than one in ten Indians choose their partner entirely on their own.",
+   "vo": "Number one. Even today, surveys suggest fewer than one in ten Indians choose their partner entirely on their own.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 7,
+   "scene": "R",
+   "caption": "So is it love... or pressure? Watch the full story on the channel.",
+   "vo": "So is it love... or pressure? Watch the full story on the channel.",
+   "gap_after": 0.45
+  }
+ ]
+}

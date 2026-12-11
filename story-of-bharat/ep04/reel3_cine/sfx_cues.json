@@ -1,0 +1,121 @@
+{
+ "duration": 49.148,
+ "cues": [
+  {
+   "type": "pop",
+   "t": 0.0,
+   "gain": 0.8
+  },
+  {
+   "type": "impact",
+   "t": 0.2,
+   "gain": 0.4
+  },
+  {
+   "type": "stamp",
+   "t": 3.243,
+   "gain": 1.0
+  },
+  {
+   "type": "impact",
+   "t": 5.13,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 8.308,
+   "gain": 0.6
+  },
+  {
+   "type": "stamp",
+   "t": 9.469,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 11.395,
+   "gain": 0.6
+  },
+  {
+   "type": "impact",
+   "t": 12.998,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 13.908,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 15.477,
+   "gain": 0.6
+  },
+  {
+   "type": "stamp",
+   "t": 17.824,
+   "gain": 1.0
+  },
+  {
+   "type": "impact",
+   "t": 19.489,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 22.603,
+   "gain": 0.8
+  },
+  {
+   "type": "stamp",
+   "t": 25.867,
+   "gain": 1.0
+  },
+  {
+   "type": "impact",
+   "t": 27.205,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 28.04,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 29.501,
+   "gain": 0.6
+  },
+  {
+   "type": "slide",
+   "t": 29.901,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 34.068,
+   "gain": 1.0
+  },
+  {
+   "type": "impact",
+   "t": 34.786,
+   "gain": 0.35
+  },
+  {
+   "type": "ticks",
+   "t": 37.595,
+   "gain": 0.6
+  },
+  {
+   "type": "impact",
+   "t": 44.424,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 45.664,
+   "gain": 0.6
+  }
+ ],
+ "room_tone": []
+}

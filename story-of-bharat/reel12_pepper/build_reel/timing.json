@@ -1,0 +1,98 @@
+{
+ "total_duration": 42.004,
+ "lead_in": 0.05,
+ "tail_out": 0.15,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "The kali mirch in your kitchen? Europe sailed around Africa for it.",
+   "vo": "The kaali mirch in your kitchen? Europe sailed around Africa, for it.",
+   "start": 0.05,
+   "end": 3.639
+  },
+  {
+   "id": 2,
+   "caption": "Why risk months at sea for a tiny black seed?",
+   "vo": "Why risk months at sea for a tiny black seed?",
+   "start": 3.889,
+   "end": 6.313
+  },
+  {
+   "id": 3,
+   "caption": "Pepper is native to India's Western Ghats.",
+   "vo": "Pepper is native to India's Western Ghats.",
+   "start": 6.563,
+   "end": 8.87
+  },
+  {
+   "id": 4,
+   "caption": "Before chilli, it was India's heat, and the world wanted it.",
+   "vo": "Before chilli, it was India's heat, and the world wanted it.",
+   "start": 9.12,
+   "end": 12.676
+  },
+  {
+   "id": 5,
+   "caption": "Peppercorns were even found in Pharaoh Ramesses the Second's mummy.",
+   "vo": "Peppercorns were even found in Pharaoh Ramesses the Second's mummy.",
+   "start": 12.926,
+   "end": 17.148
+  },
+  {
+   "id": 6,
+   "caption": "Rome once paid thousands of pounds of it as ransom.",
+   "vo": "Rome once paid thousands of pounds of it as ransom.",
+   "start": 17.398,
+   "end": 20.65
+  },
+  {
+   "id": 7,
+   "caption": "But Arab and Venetian traders controlled the route, and the price.",
+   "vo": "But Arab and Venetian traders controlled the route, and the price.",
+   "start": 20.9,
+   "end": 24.387
+  },
+  {
+   "id": 8,
+   "caption": "So Portugal looked for a way around them.",
+   "vo": "So Portugal looked for a way around them.",
+   "start": 24.637,
+   "end": 26.651
+  },
+  {
+   "id": 9,
+   "caption": "In 1498, Vasco da Gama reached Calicut.",
+   "vo": "In fourteen ninety-eight, Vasco da Gama reached Calicut.",
+   "start": 26.901,
+   "end": 30.499
+  },
+  {
+   "id": 10,
+   "caption": "Asked why, one of his men said: \"Christians and spices.\"",
+   "vo": "Asked why, one of his men said: \"Christians and spices.\"",
+   "start": 30.749,
+   "end": 34.501
+  },
+  {
+   "id": 11,
+   "caption": "Not to hide rotten meat, that's a myth.",
+   "vo": "Not to hide rotten meat, that's a myth.",
+   "start": 34.751,
+   "end": 36.531
+  },
+  {
+   "id": 12,
+   "caption": "It was flavour, medicine and status.",
+   "vo": "It was flavour, medicine and status.",
+   "start": 36.781,
+   "end": 39.099
+  },
+  {
+   "id": 13,
+   "caption": "All that, for the kali mirch in your kitchen.",
+   "vo": "All that, for the kaali mirch in your kitchen.",
+   "start": 39.349,
+   "end": 41.854
+  }
+ ]
+}

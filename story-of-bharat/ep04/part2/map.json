@@ -1,0 +1,46 @@
+{
+ "maps": [
+  {
+   "name": "india",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+   "object": "countries",
+   "projection": {
+    "type": "equirect",
+    "lon0": 79,
+    "lat0": 24
+   },
+   "keep": [
+    "India",
+    "Pakistan",
+    "Nepal",
+    "Bangladesh",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "frame": [
+    66,
+    6,
+    96,
+    37
+   ],
+   "places": {
+    "Hastinapura": [
+     29.17,
+     78.02
+    ],
+    "Madra": [
+     32.49,
+     74.53
+    ],
+    "Kashi": [
+     25.32,
+     83.0
+    ],
+    "Vidarbha": [
+     20.93,
+     77.75
+    ]
+   }
+  }
+ ]
+}

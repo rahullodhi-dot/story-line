@@ -1,0 +1,91 @@
+{
+ "total_duration": 44.517,
+ "lead_in": 0.05,
+ "tail_out": 0.3,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "Why do Hindu couples take exactly seven pheras?",
+   "vo": "Why do Hindu couples take exactly seven pheras?",
+   "start": 0.05,
+   "end": 3.523
+  },
+  {
+   "id": 2,
+   "caption": "Not five. Not nine.",
+   "vo": "Not five. Not nine.",
+   "start": 3.723,
+   "end": 5.445
+  },
+  {
+   "id": 3,
+   "caption": "The answer is over two thousand years old.",
+   "vo": "The answer is over two thousand years old.",
+   "start": 5.645,
+   "end": 8.529
+  },
+  {
+   "id": 4,
+   "caption": "Ancient texts said: walk seven steps with someone, and you become friends for life.",
+   "vo": "Ancient texts said: walk seven steps with someone, and you become friends for life.",
+   "start": 8.729,
+   "end": 13.896
+  },
+  {
+   "id": 5,
+   "caption": "So the bride and groom take seven steps by the sacred fire. Each step is a promise.",
+   "vo": "So the bride and groom take seven steps by the sacred fire. Each step is a promise.",
+   "start": 14.096,
+   "end": 19.619
+  },
+  {
+   "id": 6,
+   "caption": "Step one: food. Step two: strength.",
+   "vo": "Step one: food. Step two: strength.",
+   "start": 19.819,
+   "end": 22.547
+  },
+  {
+   "id": 7,
+   "caption": "Step three: wealth. Step four: happiness.",
+   "vo": "Step three: wealth. Step four: happiness.",
+   "start": 22.747,
+   "end": 25.587
+  },
+  {
+   "id": 8,
+   "caption": "Step five: children. Step six: a life together through every season.",
+   "vo": "Step five: children. Step six: a life together through every season.",
+   "start": 25.787,
+   "end": 30.43
+  },
+  {
+   "id": 9,
+   "caption": "And step seven? The most important one.",
+   "vo": "And step seven? The most important one.",
+   "start": 30.63,
+   "end": 33.297
+  },
+  {
+   "id": 10,
+   "caption": "The groom says: \"Be my friend.\"",
+   "vo": "The groom says: Be my friend.",
+   "start": 33.497,
+   "end": 35.575
+  },
+  {
+   "id": 11,
+   "caption": "Even Indian law says: the marriage becomes binding when the seventh step is taken.",
+   "vo": "Even Indian law says: the marriage becomes binding when the seventh step is taken.",
+   "start": 35.776,
+   "end": 41.141
+  },
+  {
+   "id": 12,
+   "caption": "Seven steps. One friendship. For life.",
+   "vo": "Seven steps. One friendship. For life.",
+   "start": 41.341,
+   "end": 44.217
+  }
+ ]
+}

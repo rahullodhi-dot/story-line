@@ -1,0 +1,17 @@
+{
+  "fps": 24, "duration": 8, "clouds": 0.7,
+  "camera": [
+    {"t": 0, "lat": 5, "lon": 25, "dist": 5.2, "shift": 0},
+    {"t": 4, "lat": 15, "lon": 55, "dist": 4.4, "shift": 0},
+    {"t": 8, "lat": 12, "lon": 85, "dist": 3.4, "shift": -200}
+  ],
+  "arcs": [
+    {"path": [[5, 38], [13, 44], [18, 58], [21, 75]], "t0": 0.8, "t1": 4.5, "color": "#ff9a3c", "height": 0.05}
+  ],
+  "markers": [
+    {"lat": 5, "lon": 38, "t0": 0.4, "color": "#ff7a3c", "size": 0.08},
+    {"lat": 21, "lon": 75, "t0": 4.3, "color": "#ff5a3c", "size": 0.1}
+  ],
+  "ash": [ {"lat": 2.7, "lon": 98.8, "t0": 5.0, "t1": 8.0, "r0": 1, "r1": 32, "alpha": 0.8} ],
+  "labels": [ {"id": "africa", "lat": 5, "lon": 25}, {"id": "india", "lat": 22, "lon": 79}, {"id": "toba", "lat": 2.7, "lon": 98.8} ]
+}

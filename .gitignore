@@ -1,0 +1,54 @@
+# Python environments and caches
+.venv*/
+__pycache__/
+*.pyc
+
+# Models (large, downloadable)
+kokoro-models/
+models/
+
+# Cloned third-party repos
+external/
+
+# Rendered media and build output (too big for GitHub)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.tif
+*.tiff
+*.psd
+*.zip
+*.7z
+*.onnx
+*.pt
+*.bin
+*.safetensors
+build/
+out/
+PREVIEW/
+voice-samples/
+
+# Tool logs and local state
+*.log
+.playwright-mcp/
+
+# Secrets
+.env
+.env.*
+*.key
+credentials*.json
+
+# Dependencies and downloaded data caches
+node_modules/
+gplates_cache/

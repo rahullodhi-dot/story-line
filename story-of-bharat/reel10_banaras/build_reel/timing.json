@@ -1,0 +1,98 @@
+{
+ "total_duration": 52.577,
+ "lead_in": 0.05,
+ "tail_out": 0.15,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "More visits than Germany's entire population.",
+   "vo": "More visits than Germany's entire population.",
+   "start": 0.05,
+   "end": 2.529
+  },
+  {
+   "id": 2,
+   "caption": "That's what Banaras got in 2024. 11 crore. Why?",
+   "vo": "That's what Banaras got in twenty twenty-four. Eleven crore. Why?",
+   "start": 2.779,
+   "end": 6.954
+  },
+  {
+   "id": 3,
+   "caption": "Five reasons. The last one only opened in 2021.",
+   "vo": "Five reasons. The last one only opened in twenty twenty-one.",
+   "start": 7.204,
+   "end": 11.918
+  },
+  {
+   "id": 4,
+   "caption": "One. It's one of the oldest living cities on earth.",
+   "vo": "One. It's one of the oldest living cities on earth.",
+   "start": 12.168,
+   "end": 15.27
+  },
+  {
+   "id": 5,
+   "caption": "Mark Twain called it older even than legend.",
+   "vo": "Mark Twain called it older even than legend.",
+   "start": 15.52,
+   "end": 18.097
+  },
+  {
+   "id": 6,
+   "caption": "Two. Every evening, the Ganga aarti lights up Dashashwamedh Ghat.",
+   "vo": "Two. Every evening, the Ganga aarti lights up Dashashwamedh Ghat.",
+   "start": 18.347,
+   "end": 23.126
+  },
+  {
+   "id": 7,
+   "caption": "Three. Hindus believe dying in Kashi brings moksha.",
+   "vo": "Three. Hindus believe dying in Kashi brings moksha.",
+   "start": 23.376,
+   "end": 26.665
+  },
+  {
+   "id": 8,
+   "caption": "On its 80-plus ghats, life and death happen in the open.",
+   "vo": "On its eighty-plus ghats, life and death happen in the open.",
+   "start": 26.915,
+   "end": 30.759
+  },
+  {
+   "id": 9,
+   "caption": "Four. About 10 km away, at Sarnath, the Buddha gave his first sermon.",
+   "vo": "Four. About ten kilometres away, at Sarnath, the Buddha gave his first sermon.",
+   "start": 31.009,
+   "end": 35.624
+  },
+  {
+   "id": 10,
+   "caption": "And five. In 2019, Banaras logged nearly 68 lakh visits.",
+   "vo": "And five. In twenty nineteen, Banaras logged nearly sixty-eight lakh visits.",
+   "start": 35.874,
+   "end": 41.474
+  },
+  {
+   "id": 11,
+   "caption": "Then, in December 2021, a new corridor linked Kashi Vishwanath temple to the Ganga.",
+   "vo": "Then, in December twenty twenty-one, a new corridor linked Kashi Vishwanath temple to the Ganga.",
+   "start": 41.724,
+   "end": 48.01
+  },
+  {
+   "id": 12,
+   "caption": "Since then, visits have soared.",
+   "vo": "Since then, visits have soared.",
+   "start": 48.26,
+   "end": 49.899
+  },
+  {
+   "id": 13,
+   "caption": "By 2024? 11 crore.",
+   "vo": "By twenty twenty-four? Eleven crore.",
+   "start": 50.149,
+   "end": 52.427
+  }
+ ]
+}

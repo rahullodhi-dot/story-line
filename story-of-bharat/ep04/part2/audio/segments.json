@@ -1,0 +1,165 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_list",
+   "caption": "About two thousand years ago, a law book called the Manusmriti made a list.",
+   "vo": "About two thousand years ago, a law book called the Manusmriti made a list.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 2,
+   "scene": "T01_list",
+   "caption": "A list of every way a man and a woman could become husband and wife.",
+   "vo": "A list of every way a man and a woman could become husband and wife.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 3,
+   "scene": "T01_list",
+   "caption": "There were eight. And they were ranked, from the most honoured, to the most shameful.",
+   "vo": "There were eight. And they were ranked, from the most honoured, to the most shameful.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 4,
+   "scene": "T02_gifts",
+   "caption": "The first four were gifts. The bride's father gave his daughter away.",
+   "vo": "The first four were gifts. The bride's father gave his daughter away.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 5,
+   "scene": "T02_gifts",
+   "caption": "In Brahma, the father himself invites a learned, good man, and gives her with honour.",
+   "vo": "In Brahma, the father himself invites a learned, good man, and gives her with honour.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 6,
+   "scene": "T02_gifts",
+   "caption": "In Daiva, she is given to the priest who leads a great fire sacrifice.",
+   "vo": "In Daiva, she is given to the priest who leads a great fire sacrifice.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 7,
+   "scene": "T02_gifts",
+   "caption": "In Arsha, the groom offers the father a cow and a bull. Not a price, a sacred gift.",
+   "vo": "In Arsha, the groom offers the father a cow and a bull. Not a price, a sacred gift.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 8,
+   "scene": "T02_gifts",
+   "caption": "And in Prajapatya, the father says just one line: may you both walk the path of dharma together.",
+   "vo": "And in Prajapatya, the father says just one line: may you both walk the path of dharma together.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 9,
+   "scene": "T03_asura",
+   "caption": "But below these four, the rules start to bend.",
+   "vo": "But below these four, the rules start to bend.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 10,
+   "scene": "T03_asura",
+   "caption": "Number five. Asura. The groom pays the family for the bride.",
+   "vo": "Number five. Asura. The groom pays the family for the bride.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 11,
+   "scene": "T03_asura",
+   "caption": "Even in the Mahabharata, King Pandu paid great wealth to marry Madri, the princess of Madra.",
+   "vo": "Even in the Mahabharata, King Pandu paid great wealth to marry Madri, the princess of Madra.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 12,
+   "scene": "T04_gandharva",
+   "caption": "Number six. Gandharva. No father. No priest. Just two people who choose each other.",
+   "vo": "Number six. Gandharva. No father. No priest. Just two people who choose each other.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 13,
+   "scene": "T04_gandharva",
+   "caption": "When King Dushyanta met Shakuntala in a forest hermitage, they married this way.",
+   "vo": "When King Dushyanta met Shakuntala in a forest hermitage, they married this way.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 14,
+   "scene": "T04_gandharva",
+   "caption": "Yes. A love marriage, written into ancient law.",
+   "vo": "Yes. A love marriage, written into ancient law.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 15,
+   "scene": "T05_rakshasa",
+   "caption": "Number seven. Rakshasa. The bride is taken by force.",
+   "vo": "Number seven. Rakshasa. The bride is taken by force.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 16,
+   "scene": "T05_rakshasa",
+   "caption": "In the Mahabharata, Bhishma rode to Kashi, and carried away three princesses from their own swayamvara.",
+   "vo": "In the Mahabharata, Bhishma rode to Kashi, and carried away three princesses from their own swayamvara.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 17,
+   "scene": "T05_rakshasa",
+   "caption": "And the shocking part? For warriors, the law book called this lawful.",
+   "vo": "And the shocking part? For warriors, the law book called this lawful.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 18,
+   "scene": "T06_paishacha",
+   "caption": "Number eight. Paishacha. Deceiving a woman who cannot say no. Every text called it the worst of all.",
+   "vo": "Number eight. Paishacha. Deceiving a woman who cannot say no. Every text called it the worst of all.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 19,
+   "scene": "T07_swayamvara",
+   "caption": "And beyond this list, there was one more path. Swayamvara, where the bride herself chose.",
+   "vo": "And beyond this list, there was one more path. Swayamvara, where the bride herself chose.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 20,
+   "scene": "T07_swayamvara",
+   "caption": "Princess Damayanti chose King Nala, even when the gods themselves came to marry her.",
+   "vo": "Princess Damayanti chose King Nala, even when the gods themselves came to marry her.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 21,
+   "scene": "T08_close",
+   "caption": "So ancient India had love, choice, money, and force, all inside one system.",
+   "vo": "So ancient India had love, choice, money, and force, all inside one system.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 22,
+   "scene": "T08_close",
+   "caption": "Then why did one form, the father's gift, win over all the others?",
+   "vo": "Then why did one form, the father's gift, win over all the others?",
+   "gap_after": 0.8
+  },
+  {
+   "id": 23,
+   "scene": "T08_close",
+   "caption": "The answer lies in two words that still decide Indian marriages today. Gotra, and caste.",
+   "vo": "The answer lies in two words that still decide Indian marriages today. Gotra, and caste.",
+   "gap_after": 1.3
+  }
+ ]
+}

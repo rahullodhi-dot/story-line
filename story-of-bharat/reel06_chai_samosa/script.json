@@ -1,0 +1,70 @@
+{
+ "title": "Chai Samosa",
+ "takes": [
+  {
+   "take": "R",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Why does India's favourite combo, chai and samosa, have a foreign story?",
+     "spoken": "Why does India's favourite combo, chai and samosa, have a foreign story?"
+    },
+    {
+     "id": 2,
+     "text": "The samosa wasn't born in India.",
+     "spoken": "The samosa wasn't born in India."
+    },
+    {
+     "id": 3,
+     "text": "A thousand years ago, Persian cooks made the \"sambosa\", a stuffed pastry.",
+     "spoken": "A thousand years ago, Persian cooks made the sambosa, a stuffed pastry."
+    },
+    {
+     "id": 4,
+     "text": "Traders from Central Asia carried it to India's royal courts.",
+     "spoken": "Traders from Central Asia carried it to India's royal courts."
+    },
+    {
+     "id": 5,
+     "text": "The poet Amir Khusrau wrote that princes loved it, filled with meat, ghee and onion.",
+     "spoken": "The poet Amir Khusrau wrote that princes loved it, filled with meat, ghee and onion."
+    },
+    {
+     "id": 6,
+     "text": "Meat? Yes. There was no potato in India yet.",
+     "spoken": "Meat? Yes. There was no potato in India yet."
+    },
+    {
+     "id": 7,
+     "text": "Potato came later, with the Portuguese. And the aloo samosa was born.",
+     "spoken": "Potato came later, with the Portuguese. And the aloo samosa was born."
+    },
+    {
+     "id": 8,
+     "text": "Now, chai. Tea grew wild in Assam, but most Indians didn't drink it.",
+     "spoken": "Now, chai. Tea grew wild in Assam, but most Indians didn't drink it."
+    },
+    {
+     "id": 9,
+     "text": "The British grew it to sell in Britain.",
+     "spoken": "The British grew it to sell in Britain."
+    },
+    {
+     "id": 10,
+     "text": "Then in the 1900s, they started selling it to Indians, with ads and free cups at railway stations.",
+     "spoken": "Then in the nineteen hundreds, they started selling it to Indians, with ads and free cups at railway stations."
+    },
+    {
+     "id": 11,
+     "text": "India made it its own: milk, sugar, ginger, cardamom.",
+     "spoken": "India made it its own: milk, sugar, ginger, cardamom."
+    },
+    {
+     "id": 12,
+     "text": "A Persian snack. A British business. One perfect Indian combo.",
+     "spoken": "A Persian snack. A British business. One perfect Indian combo."
+    }
+   ]
+  }
+ ]
+}

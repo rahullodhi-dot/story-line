@@ -1,0 +1,179 @@
+{
+ "duration": 151.552,
+ "cues": [
+  {
+   "type": "pop",
+   "t": 1.2,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 13.71,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 14.06,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 14.41,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 14.76,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 15.11,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 15.46,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 15.81,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 16.16,
+   "gain": 0.6
+  },
+  {
+   "type": "pencil",
+   "t": 20.138,
+   "gain": 0.6,
+   "dur": 0.7
+  },
+  {
+   "type": "pencil",
+   "t": 49.003,
+   "gain": 0.6,
+   "dur": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 57.986,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 63.351,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 63.797,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 65.557,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 65.757,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 67.061,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 76.305,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 76.605,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 82.698,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 90.517,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 94.194,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 94.43,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 95.445,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 96.674,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 96.874,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 104.387,
+   "gain": 1.0
+  },
+  {
+   "type": "stamp",
+   "t": 112.386,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 117.344,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 122.088,
+   "gain": 0.6
+  },
+  {
+   "type": "slide",
+   "t": 123.709,
+   "gain": 0.5
+  },
+  {
+   "type": "pencil",
+   "t": 137.191,
+   "gain": 0.6,
+   "dur": 0.6
+  },
+  {
+   "type": "impact",
+   "t": 146.748,
+   "gain": 0.5
+  },
+  {
+   "type": "impact",
+   "t": 147.544,
+   "gain": 0.5
+  }
+ ],
+ "room_tone": []
+}

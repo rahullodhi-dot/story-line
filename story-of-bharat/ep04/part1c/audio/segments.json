@@ -1,0 +1,130 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_hook",
+   "caption": "The oldest wedding in Indian history was not between two humans.",
+   "vo": "The oldest wedding in Indian history was not between two humans.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 2,
+   "scene": "T01_hook",
+   "caption": "The bride was the daughter of the Sun. The groom... was the Moon.",
+   "vo": "The bride was the daughter of the Sun. The groom... was the Moon.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 3,
+   "scene": "T01_hook",
+   "caption": "And three thousand years later, the words of that wedding are still spoken at Hindu weddings today.",
+   "vo": "And three thousand years later, the words of that wedding are still spoken at Hindu weddings today.",
+   "gap_after": 1.2
+  },
+  {
+   "id": 4,
+   "scene": "T02_today",
+   "caption": "Today, India has one of the lowest divorce rates in the world.",
+   "vo": "Today, India has one of the lowest divorce rates in the world.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 5,
+   "scene": "T02_today",
+   "caption": "In most of the world, two people fall in love, and then they marry.",
+   "vo": "In most of the world, two people fall in love, and then they marry.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 6,
+   "scene": "T02_today",
+   "caption": "In India, for centuries, it worked the other way around. You married first. Love came later.",
+   "vo": "In India, for centuries, it worked the other way around. You married first. Love came later.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 7,
+   "scene": "T02_today",
+   "caption": "So who wrote these rules? And is it love... or pressure?",
+   "vo": "So who wrote these rules? And is it love... or pressure?",
+   "gap_after": 1.2
+  },
+  {
+   "id": 8,
+   "scene": "T03_veda",
+   "caption": "To find out, we go back to that first wedding. A song older than Rome. Older than the Buddha.",
+   "vo": "To find out, we go back to that first wedding. A song older than Rome. Older than the Buddha.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 9,
+   "scene": "T03_veda",
+   "caption": "Three thousand years ago, in the land of seven rivers, poets composed the Rig Veda.",
+   "vo": "Three thousand years ago, in the land of seven rivers, poets composed the Rig Veda.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 10,
+   "scene": "T03_veda",
+   "caption": "Most of it praises gods of storm, fire and sky. But one hymn is a wedding song.",
+   "vo": "Most of it praises gods of storm, fire and sky. But one hymn is a wedding song.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 11,
+   "scene": "T03_veda",
+   "caption": "In it, the Sun's daughter rides to her groom. Her chariot is her own mind. Its canopy... the sky.",
+   "vo": "In it, the Sun's daughter rides to her groom. Her chariot is her own mind. Its canopy... the sky.",
+   "gap_after": 1.2
+  },
+  {
+   "id": 12,
+   "scene": "T04_fire",
+   "caption": "In that wedding, one guest mattered more than anyone. Not the priest. Not the parents. Fire.",
+   "vo": "In that wedding, one guest mattered more than anyone. Not the priest. Not the parents. Fire.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 13,
+   "scene": "T04_fire",
+   "caption": "Agni carried messages to the gods. So any promise made before him... reached heaven.",
+   "vo": "Agni carried messages to the gods. So any promise made before him... reached heaven.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 14,
+   "scene": "T04_fire",
+   "caption": "That is why the couple walks around the fire, and takes seven steps. Saptapadi.",
+   "vo": "That is why the couple walks around the fire, and takes seven steps. Saptapadi.",
+   "gap_after": 1.2
+  },
+  {
+   "id": 15,
+   "scene": "T05_vows",
+   "caption": "Each step is one vow. Food. Strength. Wealth. Happiness.",
+   "vo": "Each step is one vow. Food. Strength. Wealth. Happiness.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 16,
+   "scene": "T05_vows",
+   "caption": "Children. The seasons of life. And the last one... friendship.",
+   "vo": "Children. The seasons of life. And the last one... friendship.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 17,
+   "scene": "T05_vows",
+   "caption": "No signature. No ring. Seven steps, and the marriage is sealed.",
+   "vo": "No signature. No ring. Seven steps, and the marriage is sealed.",
+   "gap_after": 1.2
+  },
+  {
+   "id": 18,
+   "scene": "T06_end",
+   "caption": "But this was only one way to marry. Ancient India had eight. One was a love marriage. And one... was kidnapping.",
+   "vo": "But this was only one way to marry. Ancient India had eight. One was a love marriage. And one... was kidnapping.",
+   "gap_after": 1.2
+  }
+ ]
+}

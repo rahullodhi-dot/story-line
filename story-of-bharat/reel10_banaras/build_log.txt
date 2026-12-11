@@ -1,0 +1,29 @@
+0 2.693 cache
+1 4.505 cache
+2 4.737 cache
+3 3.437 cache
+4 2.879 cache
+5 5.155 cache
+6 3.669 cache
+7 4.272 cache
+8 4.876 cache
+9 5.619 cache
+10 6.316 cache
+11 2.043 cache
+12 2.601 cache
+characters sent (about credits used): 0
+narration 52.58s
+shot 1 83 frames ['30721565', 'germany']
+shot 2 133 frames ['31199546', '31167600']
+shot 3 149 frames ['34981439', '36119995']
+shot 4 101 frames ['36084510', 'benares_old_photo_0']
+shot 5 84 frames ['twain_1890s_0', 'benares_paint2_4']
+shot 6 151 frames ['39594628', '35211616']
+shot 7 106 frames ['35572992', '28867327']
+shot 8 123 frames ['20143633', '18821579']
+shot 9 146 frames ['37388783', '34316646']
+shot 10 176 frames ['36825003', '35680979']
+shot 11 196 frames ['corridor2_0', 'vishwanath_temple_2']
+shot 12 56 frames ['31199542']
+shot 13 73 frames ['16668745', '30721565']
+DONE C:\Users\vedan\Downloads\story-line\story-of-bharat\reel10_banaras\out\REEL10_Banaras.mp4 52.58s

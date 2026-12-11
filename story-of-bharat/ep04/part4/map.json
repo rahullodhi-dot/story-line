@@ -1,0 +1,41 @@
+{
+ "maps": [
+  {
+   "name": "india",
+   "source": "../../maps/ne/india_states.geojson",
+   "projection": {
+    "type": "equirect",
+    "lon0": 80,
+    "lat0": 21
+   },
+   "frame": [
+    67,
+    6,
+    98,
+    31.5
+   ],
+   "places": {
+    "Haryana": [
+     29.1,
+     76.1
+    ]
+   }
+  },
+  {
+   "name": "world",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json",
+   "object": "land",
+   "projection": {
+    "type": "equirect",
+    "lon0": 40,
+    "lat0": 15
+   },
+   "frame": [
+    -30,
+    -40,
+    150,
+    62
+   ]
+  }
+ ]
+}

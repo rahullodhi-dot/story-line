@@ -1,0 +1,1 @@
+{"ash": [{"alpha": 0.45, "lat": 18, "lon": 79, "r0": 1, "r1": 13, "t0": 0.2, "t1": 4.176}], "camera": [{"dist": 3.0, "lat": 18, "lon": 79, "t": 0}, {"dist": 2.6, "lat": 16, "lon": 79, "t": 5.22}], "clouds": 0.5, "duration": 5.22, "fps": 24, "labels": [{"id": "in", "lat": 20, "lon": 78}]}

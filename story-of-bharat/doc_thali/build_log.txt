@@ -1,0 +1,293 @@
+0 2.276 cache
+1 3.065 cache
+2 2.693 cache
+3 3.111 cache
+4 2.043 cache
+5 1.579 cache
+6 5.341 cache
+7 3.947 cache
+8 3.854 cache
+9 4.458 cache
+10 5.387 cache
+11 3.111 cache
+12 2.833 cache
+13 4.319 cache
+14 3.065 cache
+15 4.458 cache
+16 4.598 cache
+17 5.155 cache
+18 2.879 cache
+19 2.09 cache
+20 5.201 cache
+21 3.111 cache
+22 3.39 cache
+23 3.854 cache
+24 1.115 cache
+25 4.18 cache
+26 4.412 cache
+27 3.019 cache
+28 2.554 cache
+29 3.251 cache
+30 4.876 cache
+31 5.573 cache
+32 3.994 cache
+33 1.904 cache
+34 4.226 cache
+35 6.176 cache
+36 1.765 cache
+37 3.39 cache
+38 3.901 cache
+39 2.647 cache
+40 3.715 cache
+41 1.904 cache
+42 5.433 cache
+43 4.272 cache
+44 3.437 cache
+45 5.526 cache
+46 5.759 cache
+47 3.622 cache
+48 4.505 cache
+49 4.18 cache
+50 3.437 cache
+51 1.579 cache
+52 3.065 cache
+53 2.693 cache
+54 4.04 cache
+55 2.229 cache
+56 1.393 cache
+57 3.251 cache
+58 5.387 cache
+59 3.483 cache
+60 2.926 cache
+61 3.762 cache
+62 2.74 cache
+63 3.204 cache
+64 3.994 cache
+65 2.508 cache
+66 1.811 cache
+67 4.598 cache
+68 2.74 cache
+69 3.901 cache
+70 2.415 cache
+71 2.833 cache
+72 2.926 cache
+73 4.458 cache
+74 3.251 cache
+75 4.04 cache
+76 2.647 cache
+77 3.622 cache
+78 1.625 cache
+79 3.994 cache
+80 2.09 cache
+81 4.319 cache
+82 2.74 cache
+83 3.854 cache
+84 2.229 cache
+85 2.554 cache
+86 1.811 cache
+87 2.972 cache
+88 2.926 cache
+89 3.669 cache
+90 2.74 cache
+91 2.786 cache
+92 4.087 cache
+93 2.74 cache
+94 3.529 cache
+95 2.229 cache
+96 3.947 cache
+97 5.573 cache
+98 1.95 cache
+99 6.176 cache
+100 3.251 cache
+101 4.319 cache
+102 0.929 cache
+103 2.601 cache
+104 5.991 cache
+105 4.783 cache
+106 3.901 cache
+107 3.065 cache
+108 1.625 cache
+109 2.461 cache
+110 3.204 cache
+111 4.969 cache
+112 6.084 cache
+113 3.39 cache
+114 2.879 cache
+115 5.991 cache
+116 2.461 cache
+117 2.833 cache
+118 1.486 cache
+119 5.016 cache
+120 2.833 cache
+121 4.737 cache
+122 2.926 cache
+123 1.672 cache
+124 2.276 cache
+125 2.229 cache
+126 4.412 cache
+127 2.415 cache
+128 1.718 cache
+129 1.858 cache
+130 1.532 cache
+131 3.808 cache
+132 1.486 cache
+133 2.229 cache
+134 1.858 cache
+135 1.95 cache
+136 5.062 cache
+137 2.229 cache
+138 3.204 cache
+139 1.579 cache
+140 1.997 cache
+characters sent (about credits used): 0
+narration 578.0s = 9.63 min
+seg 1 / 149 line 108
+seg 2 / 149 line 116
+seg 3 / 149 line 98
+seg 4 / 149 line 107
+seg 5 / 149 line 68
+seg 6 / 149 line 63
+seg 7 / 149 line 170
+seg 8 / 149 line 136
+seg 9 / 149 line 129
+seg 10 / 149 card 102
+seg 11 / 149 card 102
+seg 12 / 149 line 151
+seg 13 / 149 line 174
+seg 14 / 149 line 117
+seg 15 / 149 line 100
+seg 16 / 149 line 142
+seg 17 / 149 line 101
+seg 18 / 149 line 159
+seg 19 / 149 line 155
+seg 20 / 149 line 168
+seg 21 / 149 line 101
+seg 22 / 149 line 87
+seg 23 / 149 line 168
+seg 24 / 149 line 104
+seg 25 / 149 line 119
+seg 26 / 149 line 127
+seg 27 / 149 line 39
+seg 28 / 149 card 102
+seg 29 / 149 line 151
+seg 30 / 149 line 156
+seg 31 / 149 line 107
+seg 32 / 149 line 90
+seg 33 / 149 line 112
+seg 34 / 149 line 171
+seg 35 / 149 line 193
+seg 36 / 149 line 133
+seg 37 / 149 line 75
+seg 38 / 149 line 143
+seg 39 / 149 line 197
+seg 40 / 149 line 66
+seg 41 / 149 line 114
+seg 42 / 149 line 133
+seg 43 / 149 line 96
+seg 44 / 149 line 125
+seg 45 / 149 line 63
+seg 46 / 149 line 189
+seg 47 / 149 line 139
+seg 48 / 149 line 117
+seg 49 / 149 line 179
+seg 50 / 149 line 196
+seg 51 / 149 line 124
+seg 52 / 149 line 123
+seg 53 / 149 card 102
+seg 54 / 149 line 138
+seg 55 / 149 line 121
+seg 56 / 149 line 71
+seg 57 / 149 line 103
+seg 58 / 149 line 92
+seg 59 / 149 line 132
+seg 60 / 149 line 81
+seg 61 / 149 line 63
+seg 62 / 149 line 114
+seg 63 / 149 line 174
+seg 64 / 149 line 123
+seg 65 / 149 line 104
+seg 66 / 149 line 129
+seg 67 / 149 card 102
+seg 68 / 149 line 98
+seg 69 / 149 line 115
+seg 70 / 149 line 137
+seg 71 / 149 line 99
+seg 72 / 149 line 60
+seg 73 / 149 line 149
+seg 74 / 149 line 106
+seg 75 / 149 line 132
+seg 76 / 149 line 91
+seg 77 / 149 line 109
+seg 78 / 149 line 113
+seg 79 / 149 line 150
+seg 80 / 149 line 123
+seg 81 / 149 line 138
+seg 82 / 149 line 98
+seg 83 / 149 line 125
+seg 84 / 149 line 61
+seg 85 / 149 line 132
+seg 86 / 149 line 86
+seg 87 / 149 card 102
+seg 88 / 149 line 141
+seg 89 / 149 line 95
+seg 90 / 149 line 124
+seg 91 / 149 line 81
+seg 92 / 149 line 92
+seg 93 / 149 line 79
+seg 94 / 149 line 105
+seg 95 / 149 line 98
+seg 96 / 149 line 134
+seg 97 / 149 line 102
+seg 98 / 149 line 99
+seg 99 / 149 line 136
+seg 100 / 149 line 96
+seg 101 / 149 line 121
+seg 102 / 149 line 76
+seg 103 / 149 line 131
+seg 104 / 149 line 171
+seg 105 / 149 line 76
+seg 106 / 149 line 201
+seg 107 / 149 line 115
+seg 108 / 149 line 148
+seg 109 / 149 line 46
+seg 110 / 149 line 93
+seg 111 / 149 line 198
+seg 112 / 149 line 168
+seg 113 / 149 line 132
+seg 114 / 149 line 103
+seg 115 / 149 card 102
+seg 116 / 149 line 74
+seg 117 / 149 line 85
+seg 118 / 149 line 112
+seg 119 / 149 line 163
+seg 120 / 149 line 201
+seg 121 / 149 line 126
+seg 122 / 149 line 106
+seg 123 / 149 line 194
+seg 124 / 149 line 86
+seg 125 / 149 line 105
+seg 126 / 149 line 62
+seg 127 / 149 line 167
+seg 128 / 149 line 101
+seg 129 / 149 line 164
+seg 130 / 149 line 112
+seg 131 / 149 line 67
+seg 132 / 149 line 87
+seg 133 / 149 line 83
+seg 134 / 149 line 149
+seg 135 / 149 line 91
+seg 136 / 149 line 68
+seg 137 / 149 line 79
+seg 138 / 149 card 102
+seg 139 / 149 line 72
+seg 140 / 149 line 134
+seg 141 / 149 line 62
+seg 142 / 149 line 86
+seg 143 / 149 line 76
+seg 144 / 149 line 77
+seg 145 / 149 line 167
+seg 146 / 149 line 77
+seg 147 / 149 line 113
+seg 148 / 149 line 63
+seg 149 / 149 line 188
+DONE C:\Users\vedan\Downloads\story-line\story-of-bharat\doc_thali\out\THALI_PASSPORT_Documentary.mp4 9.63 min

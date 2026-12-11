@@ -1,0 +1,32 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Arjuna, disguised as a dance teacher, woos Subhadra. Chromolithograph after R. Varma",
+   "kind": "color",
+   "commons": "File:Arjuna in disguise a dancing teacher wooing Subhadra. Chromo Wellcome V0045129.jpg",
+   "file": "P01_Arjuna_in_disguise_a_dancing_teacher_wooing_Subh.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Arjuna_in_disguise_a_dancing_teacher_wooing_Subhadra._Chromo_Wellcome_V0045129.jpg",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/78/e7/85a71ef202f7c2817defc8bd49fc.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/V0045129.html\nWellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/s6f2guea CC-BY-4.0",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2014-11-07 18:39:57",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Arjuna and Subhadra, Raja Ravi Varma",
+   "kind": "color",
+   "commons": "File:Arjuna and subhadra.jpg",
+   "file": "P02_Arjuna_and_subhadra.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Arjuna_and_subhadra.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Unknown date",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

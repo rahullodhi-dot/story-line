@@ -1,0 +1,215 @@
+{
+  "total_duration": 161.571,
+  "lead_in": 1.0,
+  "tail_out": 4.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_law",
+      "caption": "Before 1955, most Hindu women in India could not divorce their husbands. And a husband could legally take another wife.",
+      "vo": "Before nineteen fifty-five, most Hindu women in India could not divorce their husbands. And a husband could legally take another wife.",
+      "start": 1.0,
+      "end": 10.533,
+      "duration": 9.533
+    },
+    {
+      "id": 2,
+      "scene": "T01_law",
+      "caption": "Then, in a single year, the law changed everything.",
+      "vo": "Then, in a single year, the law changed everything.",
+      "start": 11.333,
+      "end": 15.026,
+      "duration": 3.693
+    },
+    {
+      "id": 3,
+      "scene": "T01_law",
+      "caption": "The Hindu Marriage Act gave both partners the right to divorce, and made one husband, one wife the law.",
+      "vo": "The Hindu Marriage Act gave both partners the right to divorce, and made one husband, one wife the law.",
+      "start": 15.826,
+      "end": 23.073,
+      "duration": 7.247
+    },
+    {
+      "id": 4,
+      "scene": "T01_law",
+      "caption": "A few years later, in 1961, giving or taking dowry became a crime.",
+      "vo": "A few years later, in nineteen sixty-one, giving or taking dowry became a crime.",
+      "start": 23.873,
+      "end": 29.97,
+      "duration": 6.097
+    },
+    {
+      "id": 5,
+      "scene": "T01_law",
+      "caption": "The rules were rewritten. But families changed much more slowly.",
+      "vo": "The rules were rewritten. But families changed much more slowly.",
+      "start": 30.77,
+      "end": 35.335,
+      "duration": 4.565
+    },
+    {
+      "id": 6,
+      "scene": "T02_ads",
+      "caption": "Because the real change did not come from parliament. It came from the newspaper.",
+      "vo": "Because the real change did not come from parliament. It came from the newspaper.",
+      "start": 36.635,
+      "end": 42.086,
+      "duration": 5.452
+    },
+    {
+      "id": 7,
+      "scene": "T02_ads",
+      "caption": "Through the twentieth century, families placed matrimonial ads. Caste. Height. Salary. Even skin colour.",
+      "vo": "Through the twentieth century, families placed matrimonial ads. Caste. Height. Salary. Even skin colour.",
+      "start": 42.886,
+      "end": 50.646,
+      "duration": 7.76
+    },
+    {
+      "id": 8,
+      "scene": "T02_ads",
+      "caption": "Then, in 1997, the ad moved online. Today, millions of Indians look for a partner on their phones.",
+      "vo": "Then, in nineteen ninety-seven, the ad moved online. Today, millions of Indians look for a partner on their phones.",
+      "start": 51.446,
+      "end": 59.889,
+      "duration": 8.443
+    },
+    {
+      "id": 9,
+      "scene": "T02_ads",
+      "caption": "The filters are new. But many of the questions are three thousand years old. Caste. Gotra. Horoscope.",
+      "vo": "The filters are new. But many of the questions are three thousand years old. Caste. Gotra. Horoscope.",
+      "start": 60.689,
+      "end": 67.74,
+      "duration": 7.051
+    },
+    {
+      "id": 10,
+      "scene": "T03_choice",
+      "caption": "And yet, something new has quietly appeared. The arranged-love marriage.",
+      "vo": "And yet, something new has quietly appeared. The arranged-love marriage.",
+      "start": 69.04,
+      "end": 73.696,
+      "duration": 4.657
+    },
+    {
+      "id": 11,
+      "scene": "T03_choice",
+      "caption": "Parents introduce. The couple decides. Both sides say yes.",
+      "vo": "Parents introduce. The couple decides. Both sides say yes.",
+      "start": 74.496,
+      "end": 79.164,
+      "duration": 4.668
+    },
+    {
+      "id": 12,
+      "scene": "T03_choice",
+      "caption": "Still, surveys suggest fewer than one in ten Indians choose their partner entirely on their own.",
+      "vo": "Still, surveys suggest fewer than one in ten Indians choose their partner entirely on their own.",
+      "start": 79.964,
+      "end": 87.164,
+      "duration": 7.2
+    },
+    {
+      "id": 13,
+      "scene": "T04_danger",
+      "caption": "For those who do, especially across caste, the path can be dangerous.",
+      "vo": "For those who do, especially across caste, the path can be dangerous.",
+      "start": 88.464,
+      "end": 93.399,
+      "duration": 4.936
+    },
+    {
+      "id": 14,
+      "scene": "T04_danger",
+      "caption": "In some villages, councils called khaps have punished couples for marrying inside their gotra, or outside their caste.",
+      "vo": "In some villages, councils called khaps have punished couples for marrying inside their gotra, or outside their caste.",
+      "start": 94.199,
+      "end": 102.226,
+      "duration": 8.027
+    },
+    {
+      "id": 15,
+      "scene": "T04_danger",
+      "caption": "In 2018, India's Supreme Court said it clearly. When two adults choose to marry, no family, no community, and no council can stop them.",
+      "vo": "In twenty eighteen, India's Supreme Court said it clearly. When two adults choose to marry, no family, no community, and no council can stop them.",
+      "start": 103.026,
+      "end": 113.589,
+      "duration": 10.563
+    },
+    {
+      "id": 16,
+      "scene": "T05_answer",
+      "caption": "So we come back to where we began.",
+      "vo": "So we come back to where we began.",
+      "start": 114.889,
+      "end": 117.173,
+      "duration": 2.284
+    },
+    {
+      "id": 17,
+      "scene": "T05_answer",
+      "caption": "India has one of the lowest divorce rates in the world. Is that love... or pressure?",
+      "vo": "India has one of the lowest divorce rates in the world. Is that love... or pressure?",
+      "start": 117.973,
+      "end": 123.744,
+      "duration": 5.772
+    },
+    {
+      "id": 18,
+      "scene": "T05_answer",
+      "caption": "The honest answer is: both.",
+      "vo": "The honest answer is: both.",
+      "start": 124.544,
+      "end": 126.944,
+      "duration": 2.4
+    },
+    {
+      "id": 19,
+      "scene": "T05_answer",
+      "caption": "Some marriages last because families stand behind the couple, through every hard year.",
+      "vo": "Some marriages last because families stand behind the couple, through every hard year.",
+      "start": 127.744,
+      "end": 133.522,
+      "duration": 5.778
+    },
+    {
+      "id": 20,
+      "scene": "T05_answer",
+      "caption": "Others last because leaving is harder than staying.",
+      "vo": "Others last because leaving is harder than staying.",
+      "start": 134.322,
+      "end": 137.895,
+      "duration": 3.574
+    },
+    {
+      "id": 21,
+      "scene": "T06_close",
+      "caption": "Three thousand years ago, a marriage was a promise made before fire. Seven steps. Seven vows.",
+      "vo": "Three thousand years ago, a marriage was a promise made before fire. Seven steps. Seven vows.",
+      "start": 139.195,
+      "end": 146.286,
+      "duration": 7.091
+    },
+    {
+      "id": 22,
+      "scene": "T06_close",
+      "caption": "Today, the promise is the same. What has changed is who gets to make it.",
+      "vo": "Today, the promise is the same. What has changed is who gets to make it.",
+      "start": 147.086,
+      "end": 152.157,
+      "duration": 5.071
+    },
+    {
+      "id": 23,
+      "scene": "T06_close",
+      "caption": "And slowly, that choice is moving to the two people who have to keep it.",
+      "vo": "And slowly, that choice is moving to the two people who have to keep it.",
+      "start": 152.957,
+      "end": 157.571,
+      "duration": 4.614
+    }
+  ]
+}

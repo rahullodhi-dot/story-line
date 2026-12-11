@@ -1,0 +1,91 @@
+{
+ "total_duration": 52.796,
+ "lead_in": 0.05,
+ "tail_out": 0.3,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "Why does India's favourite combo, chai and samosa, have a foreign story?",
+   "vo": "Why does India's favourite combo, chai and samosa, have a foreign story?",
+   "start": 0.05,
+   "end": 4.693
+  },
+  {
+   "id": 2,
+   "caption": "The samosa wasn't born in India.",
+   "vo": "The samosa wasn't born in India.",
+   "start": 4.893,
+   "end": 7.422
+  },
+  {
+   "id": 3,
+   "caption": "A thousand years ago, Persian cooks made the \"sambosa\", a stuffed pastry.",
+   "vo": "A thousand years ago, Persian cooks made the sambosa, a stuffed pastry.",
+   "start": 7.622,
+   "end": 12.16
+  },
+  {
+   "id": 4,
+   "caption": "Traders from Central Asia carried it to India's royal courts.",
+   "vo": "Traders from Central Asia carried it to India's royal courts.",
+   "start": 12.36,
+   "end": 16.405
+  },
+  {
+   "id": 5,
+   "caption": "The poet Amir Khusrau wrote that princes loved it, filled with meat, ghee and onion.",
+   "vo": "The poet Amir Khusrau wrote that princes loved it, filled with meat, ghee and onion.",
+   "start": 16.605,
+   "end": 21.743
+  },
+  {
+   "id": 6,
+   "caption": "Meat? Yes. There was no potato in India yet.",
+   "vo": "Meat? Yes. There was no potato in India yet.",
+   "start": 21.943,
+   "end": 24.887
+  },
+  {
+   "id": 7,
+   "caption": "Potato came later, with the Portuguese. And the aloo samosa was born.",
+   "vo": "Potato came later, with the Portuguese. And the aloo samosa was born.",
+   "start": 25.087,
+   "end": 29.908
+  },
+  {
+   "id": 8,
+   "caption": "Now, chai. Tea grew wild in Assam, but most Indians didn't drink it.",
+   "vo": "Now, chai. Tea grew wild in Assam, but most Indians didn't drink it.",
+   "start": 30.108,
+   "end": 34.643
+  },
+  {
+   "id": 9,
+   "caption": "The British grew it to sell in Britain.",
+   "vo": "The British grew it to sell in Britain.",
+   "start": 34.843,
+   "end": 37.071
+  },
+  {
+   "id": 10,
+   "caption": "Then in the 1900s, they started selling it to Indians, with ads and free cups at railway stations.",
+   "vo": "Then in the nineteen hundreds, they started selling it to Indians, with ads and free cups at railway stations.",
+   "start": 37.271,
+   "end": 44.024
+  },
+  {
+   "id": 11,
+   "caption": "India made it its own: milk, sugar, ginger, cardamom.",
+   "vo": "India made it its own: milk, sugar, ginger, cardamom.",
+   "start": 44.224,
+   "end": 47.933
+  },
+  {
+   "id": 12,
+   "caption": "A Persian snack. A British business. One perfect Indian combo.",
+   "vo": "A Persian snack. A British business. One perfect Indian combo.",
+   "start": 48.133,
+   "end": 52.496
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "maps": [
+  {
+   "name": "india",
+   "source": "../../maps/ne/india_states.geojson",
+   "projection": {
+    "type": "equirect",
+    "lon0": 80,
+    "lat0": 21
+   },
+   "frame": [
+    67,
+    6,
+    98,
+    31.5
+   ],
+   "places": {
+    "Delhi": [
+     28.6,
+     77.2
+    ],
+    "South": [
+     12.8,
+     78.2
+    ],
+    "Meghalaya": [
+     25.5,
+     91.3
+    ]
+   }
+  }
+ ]
+}

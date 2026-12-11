@@ -1,0 +1,1 @@
+{"bg": "#081420", "camera": [{"dist": 1.7, "head": 0, "lat": 18, "lon": 79, "t": 0, "tilt": 38}, {"dist": 1.5, "head": 6, "lat": 20, "lon": 79, "t": 5.16, "tilt": 42}], "dem": "india", "duration": 5.16, "exag": 18, "fog": 0.55, "fps": 24, "page": "terrain.html", "wash": [{"alpha": 0.45, "color": "#e03020", "lat": 18, "lon": 79, "r0": 0.05, "r1": 0.9, "t0": 0.2, "t1": 4.128}]}

@@ -1,0 +1,196 @@
+{
+ "title": "Gotra and Caste",
+ "takes": [
+  {
+   "take": "T01_strangers",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Two strangers. Different cities. Never related. They fall in love.",
+     "spoken": "Two strangers. Different cities. Never related. They fall in love.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 2,
+     "text": "Then the families ask one question... and the wedding is off.",
+     "spoken": "Then the families ask one question... and the wedding is off.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 3,
+     "text": "The question is: what is your gotra?",
+     "spoken": "The question is: what is your gotra?",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 4,
+     "text": "Same gotra. And in that moment, two strangers become brother and sister.",
+     "spoken": "Same gotra. And in that moment, two strangers become brother and sister.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 5,
+     "text": "Every Indian marriage follows two invisible rules. Marry outside your gotra. And marry inside your caste.",
+     "spoken": "Every Indian marriage follows two invisible rules. Marry outside your gotra. And marry inside your caste.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T02_gotra",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Gotra is a family line, traced back to one of the ancient sages. Vishvamitra, Vasishtha, Bharadvaja, Kashyapa, and others.",
+     "spoken": "Gotra is a family line, traced back to one of the ancient sages. Vishvamitra, Vasishtha, Bharadvaja, Kashyapa, and others.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 7,
+     "text": "It passes from father to son. For a daughter, tradition says it changes at marriage.",
+     "spoken": "It passes from father to son. For a daughter, tradition says it changes at marriage.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 8,
+     "text": "So two people of the same gotra share one ancient father. Marrying them, the texts said, was like marrying your sibling.",
+     "spoken": "So two people of the same gotra share one ancient father. Marrying them, the texts said, was like marrying your sibling.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 9,
+     "text": "In parts of North India, the rule goes further. Many communities also avoid the mother's gotra, and sometimes the whole village.",
+     "spoken": "In parts of North India, the rule goes further. Many communities also avoid the mother's gotra, and sometimes the whole village.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T03_south",
+   "lines": [
+    {
+     "id": 10,
+     "text": "And yet, the Mahabharata tells a different story. Arjuna married Subhadra, his mother's brother's daughter.",
+     "spoken": "And yet, the Mahabharata tells a different story. Arjuna married Subhadra, his mother's brother's daughter.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 11,
+     "text": "In the North, that sounds shocking. In the South, it sounds familiar.",
+     "spoken": "In the North, that sounds shocking. In the South, it sounds familiar.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 12,
+     "text": "In Tamil Nadu, Karnataka and Andhra, many families long preferred exactly this match.",
+     "spoken": "In Tamil Nadu, Karnataka and Andhra, many families long preferred exactly this match.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 13,
+     "text": "Because a mother's brother belongs to another line, his daughter was never a sister. She kept land, and trust, inside the family.",
+     "spoken": "Because a mother's brother belongs to another line, his daughter was never a sister. She kept land, and trust, inside the family.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 14,
+     "text": "Even modern law respects this. The Hindu Marriage Act bans marriage between close relatives, unless a community's custom allows it.",
+     "spoken": "Even modern law respects this. The Hindu Marriage Act bans marriage between close relatives, unless a community's custom allows it.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T04_women",
+   "lines": [
+    {
+     "id": 15,
+     "text": "Further south-west, in Kerala, Nair families for centuries traced descent through women.",
+     "spoken": "Further south-west, in Kerala, Nair families for centuries traced descent through women.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 16,
+     "text": "Property passed down the mother's line, and the family home belonged to the women.",
+     "spoken": "Property passed down the mother's line, and the family home belonged to the women.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 17,
+     "text": "In Meghalaya, among the Khasis, it still does. The youngest daughter inherits the family home.",
+     "spoken": "In Meghalaya, among the Khasis, it still does. The youngest daughter inherits the family home.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T05_caste",
+   "lines": [
+    {
+     "id": 18,
+     "text": "Now, the second rule. Caste.",
+     "spoken": "Now, the second rule. Caste.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 19,
+     "text": "Caste told you exactly where to look for a partner: inside your own jati, your own community.",
+     "spoken": "Caste told you exactly where to look for a partner: inside your own jati, your own community.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 20,
+     "text": "The old texts even named marriages across caste. Anuloma, when the man was of higher caste. And pratiloma, the reverse, which they condemned.",
+     "spoken": "The old texts even named marriages across caste. Anuloma, when the man was of higher caste. And pratiloma, the reverse, which they condemned.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 21,
+     "text": "Today, the law lets any adult marry any adult. The Special Marriage Act has existed since 1954.",
+     "spoken": "Today, the law lets any adult marry any adult. The Special Marriage Act has existed since 1954.",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 22,
+     "text": "And yet, surveys suggest only about one in twenty Indian marriages crosses caste lines.",
+     "spoken": "And yet, surveys suggest only about one in twenty Indian marriages crosses caste lines.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T06_close",
+   "lines": [
+    {
+     "id": 23,
+     "text": "Why do these walls still stand? And what happens to couples who cross them? That is Part 4.",
+     "spoken": "Why do these walls still stand? And what happens to couples who cross them? That is Part 4.",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  }
+ ]
+}

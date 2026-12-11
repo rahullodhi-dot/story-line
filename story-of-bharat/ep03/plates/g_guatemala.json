@@ -1,0 +1,1 @@
+{"camera": [{"dist": 4.2, "lat": 12, "lon": 77, "t": 0}, {"dist": 4.6, "lat": 15, "lon": -60, "t": 6.042}, {"dist": 3.3, "lat": 15.5, "lon": -90, "t": 10.07}], "clouds": 0.5, "duration": 10.07, "fps": 24, "labels": [{"id": "gua", "lat": 15.47, "lon": -90.37}], "markers": [{"color": "#9fe070", "lat": 15.47, "lon": -90.37, "size": 0.09, "t0": 6.042}]}

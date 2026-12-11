@@ -1,0 +1,37 @@
+{
+ "maps": [
+  {
+   "name": "india",
+   "source": "../../maps/ne/india_states.geojson",
+   "projection": {
+    "type": "equirect",
+    "lon0": 80,
+    "lat0": 21
+   },
+   "frame": [
+    67,
+    6,
+    98,
+    31.5
+   ],
+   "places": {
+    "Haryana": [
+     29.1,
+     76.1
+    ],
+    "South": [
+     12.8,
+     78.2
+    ],
+    "Kerala": [
+     10.3,
+     76.4
+    ],
+    "Meghalaya": [
+     25.5,
+     91.3
+    ]
+   }
+  }
+ ]
+}

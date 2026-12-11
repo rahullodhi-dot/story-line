@@ -1,0 +1,126 @@
+{
+ "total_duration": 67.939,
+ "lead_in": 0.05,
+ "tail_out": 0.35,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "Did you know widows in India were once burned alive?",
+   "vo": "Did you know widows in India were once burned alive?",
+   "start": 0.05,
+   "end": 3.33
+  },
+  {
+   "id": 2,
+   "caption": "Want to know why it really happened?",
+   "vo": "Want to know why it really happened?",
+   "start": 3.55,
+   "end": 5.576
+  },
+  {
+   "id": 3,
+   "caption": "In parts of Bengal and Rajasthan, when a husband died,",
+   "vo": "In parts of Bengal and Rajasthan, when a husband died,",
+   "start": 5.796,
+   "end": 9.524
+  },
+  {
+   "id": 4,
+   "caption": "his wife was expected to burn on his pyre. They called it Sati.",
+   "vo": "his wife was expected to burn on his pyre. They called it Sati.",
+   "start": 9.744,
+   "end": 13.603
+  },
+  {
+   "id": 5,
+   "caption": "It was sold as a widow's greatest honour.",
+   "vo": "It was sold as a widow's greatest honour.",
+   "start": 13.823,
+   "end": 16.516
+  },
+  {
+   "id": 6,
+   "caption": "But historians point to something darker. In Bengal, a widow could inherit her husband's property.",
+   "vo": "But historians point to something darker. In Bengal, a widow could inherit her husband's property.",
+   "start": 16.736,
+   "end": 22.509
+  },
+  {
+   "id": 7,
+   "caption": "Many didn't choose. Some were held down with bamboo poles.",
+   "vo": "Many didn't choose. Some were held down with bamboo poles.",
+   "start": 22.729,
+   "end": 26.288
+  },
+  {
+   "id": 8,
+   "caption": "Drums were beaten so no one could hear them scream.",
+   "vo": "Drums were beaten so no one could hear them scream.",
+   "start": 26.508,
+   "end": 29.569
+  },
+  {
+   "id": 9,
+   "caption": "British records counted thousands of cases in Bengal alone.",
+   "vo": "British records counted thousands of cases in Bengal alone.",
+   "start": 29.789,
+   "end": 34.001
+  },
+  {
+   "id": 10,
+   "caption": "It's said a young Ram Mohan Roy watched his own sister-in-law burn.",
+   "vo": "It's said a young Ram Mohan Roy watched his own sister-in-law burn.",
+   "start": 34.221,
+   "end": 38.416
+  },
+  {
+   "id": 11,
+   "caption": "He spent years fighting it.",
+   "vo": "He spent years fighting it.",
+   "start": 38.636,
+   "end": 40.451
+  },
+  {
+   "id": 12,
+   "caption": "He proved the scriptures never demanded it.",
+   "vo": "He proved the scriptures never demanded it.",
+   "start": 40.671,
+   "end": 43.32
+  },
+  {
+   "id": 13,
+   "caption": "On 4th December 1829, Sati was banned.",
+   "vo": "On the fourth of December, eighteen twenty-nine, Sati was banned.",
+   "start": 43.54,
+   "end": 47.448
+  },
+  {
+   "id": 14,
+   "caption": "Angry families appealed all the way to London. They lost.",
+   "vo": "Angry families appealed all the way to London. They lost.",
+   "start": 47.668,
+   "end": 51.372
+  },
+  {
+   "id": 15,
+   "caption": "But in 1987, eighteen-year-old Roop Kanwar died on her husband's pyre in Rajasthan.",
+   "vo": "But in nineteen eighty-seven, eighteen-year-old Roop Kanwar died on her husband's pyre in Rajasthan.",
+   "start": 51.592,
+   "end": 57.969
+  },
+  {
+   "id": 16,
+   "caption": "Only then did India make even glorifying Sati a crime.",
+   "vo": "Only then did India make even glorifying Sati a crime.",
+   "start": 58.189,
+   "end": 62.191
+  },
+  {
+   "id": 17,
+   "caption": "One man started this fight. India took 158 years to finish it.",
+   "vo": "One man started this fight. India took one hundred and fifty-eight years to finish it.",
+   "start": 62.411,
+   "end": 67.589
+  }
+ ]
+}

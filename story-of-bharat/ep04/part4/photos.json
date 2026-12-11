@@ -1,0 +1,73 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "There Comes Papa, Raja Ravi Varma, 1893",
+   "kind": "color",
+   "commons": "File:Raja Ravi Varma, There Comes Papa (1893).jpg",
+   "file": "P01_Raja_Ravi_Varma_There_Comes_Papa_1893_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_There_Comes_Papa_(1893).jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1893",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Reverie, Raja Ravi Varma, 1900",
+   "kind": "color",
+   "commons": "File:Raja Ravi Varma, Reverie.jpg",
+   "file": "P02_Raja_Ravi_Varma_Reverie.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Reverie.jpg",
+   "credit": "Raja Ravi Varma",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1900date QS:P571,+1900-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Fire ritual",
+   "kind": "color",
+   "commons": "File:Fire ritual.jpg",
+   "crop": [
+    0.42,
+    0.25,
+    0.98,
+    1.0
+   ],
+   "file": "P03_Fire_ritual.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_ritual.jpg",
+   "credit": "Nilimajhapate",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-01-10 14:48:06",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Marriage of Parvati and Shiva, 19th c.",
+   "kind": "color",
+   "commons": "File:Marriage of Parvati and Shiva, Opaque watercolor and gold on paper, First half of 19th century.tiff",
+   "crop": [
+    0.08,
+    0.1,
+    0.92,
+    0.9
+   ],
+   "file": "P04_Marriage_of_Parvati_and_Shiva_Opaque_watercolor_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Marriage_of_Parvati_and_Shiva,_Opaque_watercolor_and_gold_on_paper,_First_half_of_19th_century.tiff",
+   "credit": "Firedrop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-13 15:22:34",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "Hindu Marriage Act 1955 s.13(1): quoted text is real; page typeset in code.",
+  "Dowry Prohibition Act 1961 long title: quoted text is real; page typeset in code."
+ ]
+}

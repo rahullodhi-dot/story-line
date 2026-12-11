@@ -1,0 +1,98 @@
+{
+  "total_duration": 56.273,
+  "lead_in": 0.4,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "R",
+      "caption": "In ancient India, there were eight ways to get married. And one of them... was kidnapping.",
+      "vo": "In ancient India, there were eight ways to get married. And one of them... was kidnapping.",
+      "start": 0.4,
+      "end": 5.813,
+      "duration": 5.413
+    },
+    {
+      "id": 2,
+      "scene": "R",
+      "caption": "Let's count them. From most respected... to most forbidden.",
+      "vo": "Let's count them. From most respected... to most forbidden.",
+      "start": 6.163,
+      "end": 9.843,
+      "duration": 3.679
+    },
+    {
+      "id": 3,
+      "scene": "R",
+      "caption": "One: Brahma. The father finds a learned groom, and gives his daughter.",
+      "vo": "One: Brahma. The father finds a learned groom, and gives his daughter.",
+      "start": 10.193,
+      "end": 14.625,
+      "duration": 4.432
+    },
+    {
+      "id": 4,
+      "scene": "R",
+      "caption": "Two, three, four: marriages blessed by priests, by gifts of cattle, and by one simple line: follow dharma together.",
+      "vo": "Two, three, four: marriages blessed by priests, by gifts of cattle, and by one simple line: follow dharma together.",
+      "start": 14.975,
+      "end": 22.851,
+      "duration": 7.876
+    },
+    {
+      "id": 5,
+      "scene": "R",
+      "caption": "Five: Asura. The groom pays money for the bride. The texts did not approve.",
+      "vo": "Five: Asura. The groom pays money for the bride. The texts did not approve.",
+      "start": 23.201,
+      "end": 28.462,
+      "duration": 5.261
+    },
+    {
+      "id": 6,
+      "scene": "R",
+      "caption": "Six: Gandharva. Two people fall in love, and marry in secret. Yes... a love marriage.",
+      "vo": "Six: Gandharva. Two people fall in love, and marry in secret. Yes... a love marriage.",
+      "start": 28.812,
+      "end": 34.838,
+      "duration": 6.027
+    },
+    {
+      "id": 7,
+      "scene": "R",
+      "caption": "Seven: Rakshasa. The bride is carried away by force.",
+      "vo": "Seven: Rakshasa. The bride is carried away by force.",
+      "start": 35.188,
+      "end": 38.913,
+      "duration": 3.725
+    },
+    {
+      "id": 8,
+      "scene": "R",
+      "caption": "Even Krishna married Rukmini this way... but she had written to him, asking him to come.",
+      "vo": "Even Krishna married Rukmini this way... but she had written to him, asking him to come.",
+      "start": 39.263,
+      "end": 44.906,
+      "duration": 5.642
+    },
+    {
+      "id": 9,
+      "scene": "R",
+      "caption": "Eight: Paishacha. So dark, that every text forbade it.",
+      "vo": "Eight: Paishacha. So dark, that every text forbade it.",
+      "start": 45.256,
+      "end": 49.031,
+      "duration": 3.775
+    },
+    {
+      "id": 10,
+      "scene": "R",
+      "caption": "So which one did your grandparents have? Comment below. Full story on the channel.",
+      "vo": "So which one did your grandparents have? Comment below. Full story on the channel.",
+      "start": 49.381,
+      "end": 54.673,
+      "duration": 5.292
+    }
+  ]
+}

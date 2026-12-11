@@ -1,0 +1,96 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P02",
+   "what": "Marriage of Parvati and Shiva, watercolour, 19th c.",
+   "kind": "color",
+   "commons": "File:Marriage of Parvati and Shiva, Opaque watercolor and gold on paper, First half of 19th century.tiff",
+   "file": "P02_Marriage_of_Parvati_and_Shiva_Opaque_watercolor_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Marriage_of_Parvati_and_Shiva,_Opaque_watercolor_and_gold_on_paper,_First_half_of_19th_century.tiff",
+   "credit": "Firedrop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-13 15:22:34",
+   "license_ok": true,
+   "crop": [
+    0.08,
+    0.1,
+    0.92,
+    0.9
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Fire ritual",
+   "kind": "color",
+   "commons": "File:Fire ritual.jpg",
+   "file": "P03_Fire_ritual.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_ritual.jpg",
+   "credit": "Nilimajhapate",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-01-10 14:48:06",
+   "license_ok": true,
+   "crop": [
+    0.42,
+    0.25,
+    0.98,
+    1.0
+   ]
+  },
+  {
+   "id": "P04",
+   "what": "Rigveda manuscript, early 19th c.",
+   "kind": "color",
+   "commons": "File:Rigveda MS2097.jpg",
+   "file": "P04_Rigveda_MS2097.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "early 19th centurydate QS:P,+1850-00-00T00:00:00Z/7,P4241,Q40719727",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Surya Narayana, Ravi Varma Press",
+   "kind": "color",
+   "commons": "File:Surya Narayana.jpg",
+   "file": "P05_Surya_Narayana.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Surya_Narayana.jpg",
+   "credit": "Ravi Varma Press",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Unknown date",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Chandra, the Moon God, Mewar folio c.1700-1725 (LACMA)",
+   "kind": "color",
+   "commons": "File:Chandra, The Moon God; Folio from a Book of Dreams LACMA M.83.219.2 (1 of 3).jpg",
+   "file": "P06_Chandra_The_Moon_God_Folio_from_a_Book_of_Dreams.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Chandra,_The_Moon_God;_Folio_from_a_Book_of_Dreams_LACMA_M.83.219.2_(1_of_3).jpg",
+   "credit": "Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-34373004-O3.jpg\nGallery: http://collections.lacma.org/node/248100 archive copy at the Wayback Machine",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "between 1700 and 1725date QS:P571,+1750-00-00T00:00:00Z/7,P1319,+1700-00-00T00:00:00Z/9,P1326,+1725-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Hindu wedding fire ceremony",
+   "kind": "color",
+   "commons": "File:Hindu wedding fire ceremony.jpg",
+   "file": "P07_Hindu_wedding_fire_ceremony.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Hindu_wedding_fire_ceremony.jpg",
+   "credit": "Appaiah",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-10-24 18:35:20",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

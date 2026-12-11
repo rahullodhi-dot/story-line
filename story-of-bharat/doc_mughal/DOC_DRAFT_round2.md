@@ -1,0 +1,178 @@
+# WHAT THE MUGHAL EMPERORS REALLY ATE (documentary draft, round 2)
+
+Target 8-10 min, calm English voice (ElevenLabs), same style as "Your Thali Has a Passport".
+One line = one shot. Lines start with "- ". [MAP] marks a map shot.
+Channel promise: India's Hidden Truths. The topic stays on food only: no praise or blame of any ruler.
+Sources for every line: RESEARCH.md.
+
+## 0. Cold open
+
+- The butter chicken on your plate? No Mughal emperor ever tasted it.
+- Or this tandoori chicken. Yet menus call it all Mughlai.
+- So what did the Mughals really eat?
+- An emperor who cried over a melon.
+- An emperor who drank Ganga water, wherever he travelled.
+- And a poisoned dinner, in the empire's very first year.
+- We know, because they and the people around them wrote it all down.
+
+## 1. The homesick king
+
+- The man who founded the Mughal empire did not like Indian food.
+- His name was Babur. In 1526, he won the battle of Panipat. [MAP: Ferghana to Panipat]
+- In his diary, he made a list of what Hindustan, as he called India, did not have.
+- No grapes. No musk-melons. No ice. No cold water.
+- No good bread in the bazaars.
+- But one fruit won him over.
+- The mango. "The best fruit of Hindustan," he wrote.
+- Babur was curious. He had never seen Indian dishes.
+- So he called the cooks of the defeated Sultan, Ibrahim Lodi.
+- Fifty or sixty came. He kept four.
+- That curiosity almost killed him.
+
+## 2. The poisoned bread
+
+- December 1526. Friday evening, in Agra. [MAP: Agra]
+- Ibrahim Lodi's mother wanted revenge.
+- She sent a small packet of poison to a royal food taster.
+- He passed it to the Indian cooks, with a promise of land.
+- But it could not go into the cooking pot.
+- Babur's rule was strict: Indian cooks had to taste from every pot.
+- So the poison was sprinkled on thin slices of bread.
+- And covered with buttered fritters.
+- Babur ate hare, a lot of fried carrot, and a few bites of that dish.
+- Then he felt sick. And he vomited, again and again.
+- He grew suspicious.
+- He ordered some of the vomit fed to a dog.
+- The dog's belly swelled. It lay still until noon.
+- Then it got up. It lived. And so did Babur.
+- He wrote home: "I know today the worth of life."
+- The punishments were brutal.
+- But Babur's heart was still somewhere else.
+
+## 3. Tears for a melon
+
+- In a letter home, Babur asked a question.
+- How can anyone forget the melons and grapes of home? [MAP: Kabul, Ferghana]
+- Then he confessed.
+- A melon was brought to him.
+- He cut it. He ate it. And he wrote: "I was all tears."
+- The founder of an empire, crying over a melon.
+- Later, a melon grower from Balkh raised melons for him in Agra.
+- Grapevines grew in his garden.
+- At last, he wrote, he felt content.
+- Babur died in 1530.
+- His grandson would run a kitchen like a machine.
+
+## 4. Akbar's kitchen
+
+- Akbar's minister, Abul Fazl, recorded the empire in a book, the Ain-i-Akbari.
+- Even the kitchen.
+- Akbar ate just once in twenty-four hours, he wrote.
+- And he stopped before he was full.
+- But when Akbar asked for food, a hundred dishes could be ready within an hour.
+- Every dish was tasted three times, then sealed shut.
+- Nothing was left to chance.
+- And the water?
+- At home and on his travels, Akbar drank Ganga water.
+- He called it the water of immortality.
+- It came in sealed jars, all the way from the Ganga. [MAP: Agra, Ganga, Haridwar]
+- But how do you get cold water in an Indian summer?
+- Akbar's servants used saltpetre to chill it.
+- And from the mid-1580s, there was ice.
+- Carried down from the mountains north of Lahore, by land and by river. [MAP: Lahore, mountains to the north]
+- Babur had complained there was no ice in Hindustan.
+- His grandson had it brought to his table.
+
+## 5. What was on Akbar's plate?
+
+- The Ain-i-Akbari even lists recipes.
+- The first list is dishes without meat. They called it sufiyana.
+- Khichdi. Halwa. Saag. Sweet saffron rice.
+- Khichdi, a dish of the common people, on the emperor's list.
+- The meat lists have kebab, dopiyaza, haleem and pulao.
+- And one more. "Qutab," the book says, "which the people of Hind call sanbusa."
+- The samosa.
+- Now look at the spices in those recipes.
+- Pepper. Ginger. Cloves. Saffron. Cardamom.
+- But not one recipe uses chilli.
+- The heat came from black pepper.
+- Remember that butter chicken? Hold on to it.
+- Akbar also often skipped meat.
+- His son wrote that Akbar ate meat only three months a year.
+- One of Akbar's sayings was recorded.
+- "It is not right that a man should make his stomach the grave of animals."
+- His son, though, had other plans for his stomach.
+
+## 6. Jahangir, the food explorer
+
+- Jahangir wrote his own memoirs. And they are full of food.
+- "Of all fruits," he wrote, "I am very fond of mangoes."
+- One noble stretched the mango season by two months for him.
+- He ate only fish with scales.
+- He believed fish without scales ate dead animals.
+- And he called the rohu the best fish in Hindustan.
+- Then, one day, a noble came back from Portuguese Goa. [MAP: Goa to Agra]
+- He had bought rare things there, whatever the price.
+- Among them, a bird Jahangir had never seen.
+- It danced like a peacock. Its head changed colour like a chameleon.
+- Jahangir was amazed. He ordered his painters to draw it.
+- The bird was a turkey. Another traveller from the Americas.
+- And in Gujarat, the emperor tried a common people's dish. [MAP: Gujarat]
+- Bajra and peas, cooked together. A khichdi.
+- "It suited me well," he wrote.
+- He ordered it to be served on his meatless days.
+- An emperor, asking for bajra khichdi.
+- He would not be the last.
+
+## 7. Fathers, sons and mangoes
+
+- Jahangir's son, Shah Jahan, built the Taj Mahal.
+- A French traveller, Bernier, heard that khichdi was one of his favourite dishes.
+- Shah Jahan and his son Aurangzeb disagreed on many things.
+- Even on sending mangoes to the court.
+- Aurangzeb later took the throne.
+- In old age, he wrote many letters to his son. Some are about food.
+- "I remember the taste of your khichdi and biryani in winter."
+- He wanted his son's biryani cook, a man called Sulaiman.
+- The son would not give him up.
+- So the old emperor asked: find me one of his pupils.
+- Another time, his son sent him mangoes, and asked him to name them.
+- The emperor chose two Sanskrit names.
+- Sudha-ras. Nectar juice.
+- And Rasna-vilas. A delight for the tongue.
+- From Babur to Aurangzeb, two foods keep coming back. Mangoes and khichdi.
+
+## 8. So where did "Mughlai" come from?
+
+- In 1857, the last Mughal emperor lost his throne. [MAP: Delhi]
+- The court's cooks, the khansamas, needed new masters.
+- Many found them in Rampur and Hyderabad. [MAP: Rampur, Hyderabad]
+- The royal food lived on in their kitchens.
+- Then came 1947.
+- Refugees from Peshawar opened a small restaurant in Delhi's Daryaganj. [MAP: Peshawar to Delhi]
+- Its name was Moti Mahal.
+- It made tandoori chicken famous.
+- Butter chicken came from the same story, though two families still fight in court over who made it first.
+- One family says the 1930s, in Peshawar. The other says Delhi, after 1947.
+- Either way, it was born decades after the last Mughal emperor lost his throne.
+- No Mughal emperor could ever have tasted it.
+
+## 9. Back to the menu
+
+- So next time a menu says Mughlai, think of the real Mughal table.
+- Pepper, not chilli. Samosa, kebab and khichdi.
+- Babur came to India and cried for his melons.
+- Five generations later, his descendant was naming mangoes in Sanskrit.
+- In the kitchen, India won them over.
+
+End card text (not narrated): "Which Mughal emperor's plate would you choose? Tell us in the comments."
+Pinned comment: "This video is only about food, from the emperors' own records."
+
+## Visual rules
+
+- First frame: real butter chicken close-up, steam, a spoon lifting gravy, fast cuts to tandoori chicken. Then a hard cut to an old manuscript page (Baburnama miniature).
+- On-screen text at 0 s: NO MUGHAL EMPEROR ATE THIS
+- Use Mughal miniatures (Baburnama, Akbarnama, Padshahnama, the Jahangir-era turkey painting) from museum open-access collections, plus food close-ups and maps. No modern people.
+- Every India map: Kashmir cropped; the Northeast drawn with the de-facto border (channel rules). For the Ferghana and Lahore maps, use a tight frame with no modern borders.
+- Violence (chapter 2): no gore images. Only the bread, the dog and a sealed dish.
+- Pronunciation check: Babur, Ferghana, Panipat, Ibrahim Lodi, Balkh, Abul Fazl, Ain-i-Akbari, sufiyana, dopiyaza, haleem, qutab, sanbusa, rohu, bajra, Bernier, Sudha-ras, Rasna-vilas, khansama, Rampur, Daryaganj, Moti Mahal, years 1526, 1530, 1857, 1947.

@@ -1,0 +1,1 @@
+{"camera": [{"dist": 4.8, "lat": 10, "lon": -80, "t": 0}, {"dist": 3.6, "lat": 18, "lon": -98, "t": 8.91}], "clouds": 0.5, "duration": 8.91, "fps": 24, "labels": [{"id": "mx", "lat": 19.4, "lon": -99.1}], "markers": [{"color": "#ff4030", "lat": 19.4, "lon": -99.1, "size": 0.09, "t0": 0.8}]}

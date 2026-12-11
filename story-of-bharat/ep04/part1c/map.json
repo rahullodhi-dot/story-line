@@ -1,0 +1,42 @@
+{
+ "maps": [
+  {
+   "name": "world",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json",
+   "object": "land",
+   "projection": {
+    "type": "equirect",
+    "lon0": 40,
+    "lat0": 15
+   },
+   "frame": [
+    -30,
+    -40,
+    150,
+    62
+   ]
+  },
+  {
+   "name": "sindhu",
+   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/land-50m.json",
+   "object": "land",
+   "projection": {
+    "type": "equirect",
+    "lon0": 73.5,
+    "lat0": 30
+   },
+   "frame": [
+    64,
+    23,
+    83,
+    37
+   ],
+   "places": {
+    "Sapta Sindhu": [
+     31.2,
+     73.8
+    ]
+   }
+  }
+ ]
+}
