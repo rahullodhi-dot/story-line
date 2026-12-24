@@ -1,0 +1,8680 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 618538,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 120,
+    "dDurationMs": 5760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "क्या"
+    }, {
+      "utf8": " आपने",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " कभी",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " कॉलेज",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " रोड,",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " कोचिंग",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " हब",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 3070,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3080,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "या"
+    }, {
+      "utf8": " व्यस्त",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " बाजार",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " कोने",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " ऐसा",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 5870,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5880,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पानीपुरी"
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " ठेला",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " देखा",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " जिसके",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " आगे",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " शाम",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 8150,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8160,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "को"
+    }, {
+      "utf8": " पैर",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " रखने",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " जगह",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " होती?",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " जहां",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " बाहर",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 10710,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 10720,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "एक"
+    }, {
+      "utf8": " चमकते",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " हुए",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " बोर्ड",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " बड़े-बड़े",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " अक्षरों",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 12990,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13000,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में"
+    }, {
+      "utf8": " लिखा",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " होता",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " सिर्फ",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 15310,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15320,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनलिमिटेड"
+    }, {
+      "utf8": " पानीपुरी,",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " जितना",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " खा",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " सको",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " उतना",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 17990,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18000,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खाओ।"
+    }, {
+      "utf8": " पहली",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " नजर",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " देखने",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " वाले",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " लगता",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 20230,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 20240,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कि"
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " पक्का",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " पागल",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " गया",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 22990,
+    "dDurationMs": 2730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23000,
+    "dDurationMs": 5640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आज"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " दौर",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " जहां",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " प्लेट",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " गोलगप्पे",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2520
+    } ]
+  }, {
+    "tStartMs": 25710,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 25720,
+    "dDurationMs": 6320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पानीपुरी"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 30",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " 40",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " रुपए",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " आसानी",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2560
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 2720
+    } ]
+  }, {
+    "tStartMs": 28630,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 28640,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाते"
+    }, {
+      "utf8": " हैं,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " वहां",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " खिलाकर",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 32030,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 32040,
+    "dDurationMs": 4760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कोई"
+    }, {
+      "utf8": " भला",
+      "tOffsetMs": 239
+    }, {
+      "utf8": " कैसे",
+      "tOffsetMs": 559
+    }, {
+      "utf8": " कमा",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " सकता",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " है?",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " सबसे",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " हैरान",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 34430,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 34440,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "करने"
+    }, {
+      "utf8": " वाली",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " बात",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " नौजवान",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 36790,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 36800,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लड़का"
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " कॉलेज",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " लड़कियों",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " ग्रुप",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " वहां",
+      "tOffsetMs": 1880
+    } ]
+  }, {
+    "tStartMs": 38870,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 38880,
+    "dDurationMs": 5880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पहुंचता"
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " 25",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " 35",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " पानीपुरी",
+      "tOffsetMs": 2240
+    }, {
+      "utf8": " आराम",
+      "tOffsetMs": 2880
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 3280
+    } ]
+  }, {
+    "tStartMs": 42270,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 42280,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खा"
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " तब",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " मुस्कुराते",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 44750,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 44760,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हुए"
+    }, {
+      "utf8": " पूछता",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " दूं",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " भैया?",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 47230,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 47240,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तीखा"
+    }, {
+      "utf8": " करूं",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " क्या?",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " जरा",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " ठहरिए",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " थोड़ा",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 49390,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 49400,
+    "dDurationMs": 4120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सोचिए।"
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " वो",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " अपनी",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " जेब",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 51590,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 51600,
+    "dDurationMs": 4320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पैसा"
+    }, {
+      "utf8": " लुटा",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " है?",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " उसने",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " चैरिटी",
+      "tOffsetMs": 1480
+    } ]
+  }, {
+    "tStartMs": 53510,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 53520,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खोली"
+    }, {
+      "utf8": " है?",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " फिर",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " उसके",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " मसालों",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 55910,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 55920,
+    "dDurationMs": 4320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कोई"
+    }, {
+      "utf8": " गड़बड़",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " है?",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " जी",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " नहीं,",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " वहां",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1880
+    } ]
+  }, {
+    "tStartMs": 57950,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 57960,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चैरिटी"
+    }, {
+      "utf8": " चल",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " सस्ती",
+      "tOffsetMs": 1920
+    } ]
+  }, {
+    "tStartMs": 60230,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 60240,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मिलावट।"
+    }, {
+      "utf8": " इसके",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " पीछे",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " छुपा",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 62590,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 62600,
+    "dDurationMs": 5640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "साइकोलॉजी,"
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " केमिस्ट्री,",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " मसालों",
+      "tOffsetMs": 1639
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 64910,
+    "dDurationMs": 3330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 64920,
+    "dDurationMs": 6720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सटीक"
+    }, {
+      "utf8": " अनुपात",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " ऐसा",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " जमीनी",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 2360
+    }, {
+      "utf8": " गणित",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 68230,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 68240,
+    "dDurationMs": 6400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जिसे"
+    }, {
+      "utf8": " 99%",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " लोग",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " देखते",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 2240
+    }, {
+      "utf8": " लेकिन",
+      "tOffsetMs": 2560
+    }, {
+      "utf8": " समझ",
+      "tOffsetMs": 2920
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 3240
+    } ]
+  }, {
+    "tStartMs": 71630,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 71640,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पाते।"
+    }, {
+      "utf8": " आज",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " इस",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " केस",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " स्टडी",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " वाली",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 74630,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 74640,
+    "dDurationMs": 6120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनलिमिटेड"
+    }, {
+      "utf8": " पानीपुरी",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " पूरे",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " खेल",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " परत",
+      "tOffsetMs": 2480
+    }, {
+      "utf8": " दर",
+      "tOffsetMs": 2720
+    } ]
+  }, {
+    "tStartMs": 77630,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 77640,
+    "dDurationMs": 6040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "परत"
+    }, {
+      "utf8": " समझेंगे।",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " देखेंगे",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " कैसे",
+      "tOffsetMs": 2360
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 2840
+    } ]
+  }, {
+    "tStartMs": 80750,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80760,
+    "dDurationMs": 5720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ही"
+    }, {
+      "utf8": " बाजार",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " बेचने",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 83670,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 83680,
+    "dDurationMs": 5160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "वाले"
+    }, {
+      "utf8": " दो",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " ठेलों",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " 3",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " कर्ज",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 86470,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 86480,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में"
+    }, {
+      "utf8": " डूबकर",
+      "tOffsetMs": 80
+    }, {
+      "utf8": " बंद",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " जबकि",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " दूसरा",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " उसी",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 88830,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 88840,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "₹50"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " ऑफर",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " दम",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " लाखों",
+      "tOffsetMs": 2520
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2960
+    } ]
+  }, {
+    "tStartMs": 91950,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 91960,
+    "dDurationMs": 4520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कमाई"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " नई",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " गाड़ी",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " मालिक",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " बन",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 94310,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 94320,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चलिए"
+    }, {
+      "utf8": " इस",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " पूरे",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " गणित",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " गहराई",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " उतरते",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 96470,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 96480,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हैं।"
+    }, {
+      "utf8": " अपने",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " आसपास",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " भीड़भाड़",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " वाले",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 98950,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 98960,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बाजार,"
+    }, {
+      "utf8": " स्कूल,",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " कॉलेज",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " बाहर",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " शाम",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2720
+    } ]
+  }, {
+    "tStartMs": 101870,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 101880,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चौराहे"
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " नजर",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " डालिए।",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " साल",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " गर्मियों",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 104430,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 104440,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बरसात"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " दर्जनों",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " नए",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " स्टॉल",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " खुलते",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 107190,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 107200,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हैं।"
+    }, {
+      "utf8": " शुरुआती",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " कुछ",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " हफ्तों",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " ऑफर्स",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 109630,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 109640,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "शोर-शराबे"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " चलते",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " खूब",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " जुटती",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 2440
+    } ]
+  }, {
+    "tStartMs": 112270,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 112280,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लेकिन"
+    }, {
+      "utf8": " कुछ",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " महीनों",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " आधे",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " ज्यादा",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " नए",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 114750,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 114760,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ठेले"
+    }, {
+      "utf8": " गायब",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " जाते",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " हैं।",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " वहीं",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " दूसरी",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " तरफ",
+      "tOffsetMs": 1880
+    } ]
+  }, {
+    "tStartMs": 116950,
+    "dDurationMs": 2850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 116960,
+    "dDurationMs": 5052,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "उसी"
+    }, {
+      "utf8": " इलाके",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " कोने",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " पुराना",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " ठेला",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 119790,
+    "dDurationMs": 2222,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 119800,
+    "dDurationMs": 4852,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सालों"
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " डटा",
+      "tOffsetMs": 492
+    }, {
+      "utf8": " रहता",
+      "tOffsetMs": 812
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 1012
+    }, {
+      "utf8": " जिसके",
+      "tOffsetMs": 1172
+    }, {
+      "utf8": " मालिक",
+      "tOffsetMs": 1452
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1772
+    }, {
+      "utf8": " पास",
+      "tOffsetMs": 1892
+    } ]
+  }, {
+    "tStartMs": 122002,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 122012,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "न"
+    }, {
+      "utf8": " सिर्फ",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " पक्का",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " होता",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " बल्कि",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " घर,",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 124642,
+    "dDurationMs": 2850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 124652,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "परिवार"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " संपत्ति",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " धीरे-धीरे",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " बढ़ती",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 127482,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 127492,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाती"
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " सवाल",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " रेट",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " जैसा",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 130042,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 130052,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है,"
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " आ",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " इंसान",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " कंगाल",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 132962,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 132972,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "क्यों"
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " दूसरा",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " अमीर",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " कैसे",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " बन",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 135042,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 135052,
+    "dDurationMs": 4520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाता"
+    }, {
+      "utf8": " है?",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " इसका",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " जवाब",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " ग्राहकों",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " गिनती",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 137322,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 137332,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नहीं,"
+    }, {
+      "utf8": " बल्कि",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " तैयारी,",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 139562,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 139572,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "स्वाद"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " मेनू",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " संतुलन",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " छुपा",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 142122,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 142132,
+    "dDurationMs": 6600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बाहर"
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " देखने",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " इंसान",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " बस",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " यही",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " हिसाब",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 144562,
+    "dDurationMs": 4170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 144572,
+    "dDurationMs": 6680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लगाता"
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " मान",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " लीजिए",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " रोज",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " 120",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 2840
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 3280
+    } ]
+  }, {
+    "tStartMs": 148722,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 148732,
+    "dDurationMs": 6660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "वाली"
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " पूरी",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " खाते",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 151242,
+    "dDurationMs": 4150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 151252,
+    "dDurationMs": 6240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "का"
+    }, {
+      "utf8": " हुआ",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " ₹6000",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " सीधा",
+      "tOffsetMs": 2240
+    }, {
+      "utf8": " ₹1",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " लाख",
+      "tOffsetMs": 3040
+    } ]
+  }, {
+    "tStartMs": 155382,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 155392,
+    "dDurationMs": 4860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "80,000"
+    }, {
+      "utf8": " सुनने",
+      "tOffsetMs": 340
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 660
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 820
+    }, {
+      "utf8": " आंकड़ा",
+      "tOffsetMs": 940
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 1420
+    }, {
+      "utf8": " शानदार",
+      "tOffsetMs": 1660
+    } ]
+  }, {
+    "tStartMs": 157482,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 157492,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लगता"
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " लेकिन",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " गल्ले",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " आने",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 160242,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 160252,
+    "dDurationMs": 5380,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मुनाफा"
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " होता।",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " इसी",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " चमकते",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " हुए",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " हिसाब",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 162802,
+    "dDurationMs": 2830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 162812,
+    "dDurationMs": 5140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाल"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " 26",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " साल",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " फंस",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " गया।",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 165622,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 165632,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "एक"
+    }, {
+      "utf8": " प्राइवेट",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " फर्म",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " सेल्स",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " डिलीवरी",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 167942,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 167952,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "काम"
+    }, {
+      "utf8": " करता",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " था,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " जहां",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " उसे",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " ₹18000",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 170702,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 170712,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मिलते"
+    }, {
+      "utf8": " थे।",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " सुबह",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " शाम",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " तक",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " भागदौड़,",
+      "tOffsetMs": 1760
+    } ]
+  }, {
+    "tStartMs": 173062,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 173072,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पेट्रोल"
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " आखिर",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1920
+    } ]
+  }, {
+    "tStartMs": 175302,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 175312,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तंगी।"
+    }, {
+      "utf8": " यही",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " उसकी",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " रोजमर्रा",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " जिंदगी",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " थी।",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 177702,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 177712,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सूरज"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " हाथ",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " बचपन",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " चाट",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " मसाले",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 180662,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 180672,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खट्टे"
+    }, {
+      "utf8": " तीखे",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " जायका",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " अच्छा",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " था।",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 182742,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 182752,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "छुट्टियों"
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " त्यौहारों",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " वह",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " घर",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 185342,
+    "dDurationMs": 2730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 185352,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दोस्तों"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " पूरी",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " चाट",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " बनाता",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 188062,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 188072,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सब"
+    }, {
+      "utf8": " उसकी",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " तारीफ",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " करते।",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " दोस्त",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " अक्सर",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " मजाक",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 190622,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 190632,
+    "dDurationMs": 4480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जोश"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " कहते,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " भाई",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " तेरे",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 193262,
+    "dDurationMs": 1850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 193272,
+    "dDurationMs": 4160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कमाल"
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " नौकरी",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " रखा",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " है?",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " तू",
+      "tOffsetMs": 1640
+    } ]
+  }, {
+    "tStartMs": 195102,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 195112,
+    "dDurationMs": 4520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनलिमिटेड"
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " पूरी",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " ठेला",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " लगा",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " ले,",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 197422,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 197432,
+    "dDurationMs": 4480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "टूट"
+    }, {
+      "utf8": " पड़ेगी",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " तू",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " खूब",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " पैसा",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " कमाएगा।",
+      "tOffsetMs": 1640
+    } ]
+  }, {
+    "tStartMs": 199622,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 199632,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दोस्तों"
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " बातें",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " दिल",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " बैठ",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " गई।",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 201902,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 201912,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "उसने"
+    }, {
+      "utf8": " अपनी",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " थोड़ी",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " बचत",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " निकाली,",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1880
+    } ]
+  }, {
+    "tStartMs": 203982,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 203992,
+    "dDurationMs": 4240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दोस्त"
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " कुछ",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " पैसे",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " उधार",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " कुल",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " मिलाकर",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 206502,
+    "dDurationMs": 1730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 206512,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "₹120000"
+    } ]
+  }, {
+    "tStartMs": 208222,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 208232,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "का"
+    }, {
+      "utf8": " इंतजाम",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " किया।",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " उसने",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " व्यस्त",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " कोचिंग",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 210502,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 210512,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कॉलेज"
+    }, {
+      "utf8": " एरिया",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " पास",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " अच्छी",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " जगह",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " तय",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " की,",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 212902,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 212912,
+    "dDurationMs": 6080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नया"
+    }, {
+      "utf8": " स्टील",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " ठेला",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " बनवाया,",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " बर्तन,",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " बड़े",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 215502,
+    "dDurationMs": 3490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 215512,
+    "dDurationMs": 6680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ड्रम,"
+    }, {
+      "utf8": " ग्लास,",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " प्लेट,",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " तिरपाल,",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " लाइटिंग",
+      "tOffsetMs": 2480
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 3280
+    } ]
+  }, {
+    "tStartMs": 218982,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 218992,
+    "dDurationMs": 6880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "शुरुआती"
+    }, {
+      "utf8": " सामान",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " करीब",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " ₹85000",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 2840
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 3080
+    } ]
+  }, {
+    "tStartMs": 222182,
+    "dDurationMs": 3690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 222192,
+    "dDurationMs": 7400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दिए।"
+    }, {
+      "utf8": " बाकी",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " ₹35000",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " उसने",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " सूजी,",
+      "tOffsetMs": 2320
+    }, {
+      "utf8": " आटा,",
+      "tOffsetMs": 3080
+    } ]
+  }, {
+    "tStartMs": 225862,
+    "dDurationMs": 3730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 225872,
+    "dDurationMs": 6280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मैदा,"
+    }, {
+      "utf8": " आलू,",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " मटर,",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " इमली,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " पुदीना,",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " धनिया,",
+      "tOffsetMs": 3040
+    } ]
+  }, {
+    "tStartMs": 229582,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 229592,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मसाले"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " तेल",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " इंतजाम",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " किया।",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 232142,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 232152,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बड़े"
+    }, {
+      "utf8": " जोश",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " शुरू",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " किया।",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " उसके",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " मन",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 234422,
+    "dDurationMs": 2130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 234432,
+    "dDurationMs": 4720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में"
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " सोच",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " थी",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " नया",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 236542,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 236552,
+    "dDurationMs": 4880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्राहकों"
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " दिल",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " खोलकर",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " खिलाना",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " चाहिए",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " ताकि",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 239142,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 239152,
+    "dDurationMs": 5462,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नाम"
+    }, {
+      "utf8": " बने",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " नाराज",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " हो।",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 241422,
+    "dDurationMs": 3192,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 241432,
+    "dDurationMs": 5462,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्राहक"
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " देता",
+      "tOffsetMs": 1062
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1342
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1542
+    }, {
+      "utf8": " खुद",
+      "tOffsetMs": 1902
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 2182
+    }, {
+      "utf8": " आगे",
+      "tOffsetMs": 2382
+    }, {
+      "utf8": " बढ़कर",
+      "tOffsetMs": 2622
+    } ]
+  }, {
+    "tStartMs": 244604,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 244614,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बड़े-बड़े"
+    }, {
+      "utf8": " कुरकुरे",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " गोलगप्पे",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " भरता,",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " खूब",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 246884,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 246894,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सारा"
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " मटर",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " डालता",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " मीठी",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " खट्टी",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " चटनी",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 249884,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 249894,
+    "dDurationMs": 5560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दिल"
+    }, {
+      "utf8": " खोलकर",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " देता।",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " कहा",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 252204,
+    "dDurationMs": 3250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 252214,
+    "dDurationMs": 5920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कि"
+    }, {
+      "utf8": " भैया",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " थोड़ा",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " तीखा",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " गाढ़ा",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " मसाला",
+      "tOffsetMs": 2720
+    }, {
+      "utf8": " डाल",
+      "tOffsetMs": 3080
+    } ]
+  }, {
+    "tStartMs": 255444,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 255454,
+    "dDurationMs": 5440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दो"
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " झिझक",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " मारे",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " हाथ",
+      "tOffsetMs": 2320
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 258124,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 258134,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ना"
+    }, {
+      "utf8": " निकल",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " जाए",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " इस",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " डर",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " बार",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " भर-भर",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 260884,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 260894,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मसाला"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " डाल",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " देता।",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " उसे",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " लगता",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 263204,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 263214,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्राहक"
+    }, {
+      "utf8": " जितना",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " ज्यादा",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " खाएगा",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " उतना",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " खुश",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 265484,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 265494,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "होगा"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " उतना",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " ज्यादा",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " लोगों",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " बताएगा।",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 267804,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 267814,
+    "dDurationMs": 5720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पहले"
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " अच्छी",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 270164,
+    "dDurationMs": 3370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 270174,
+    "dDurationMs": 5640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रही।"
+    }, {
+      "utf8": " ऑफर",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " वजह",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " रोज",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " औसतन",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " 110",
+      "tOffsetMs": 2320
+    }, {
+      "utf8": " लोग",
+      "tOffsetMs": 3000
+    }, {
+      "utf8": " आने",
+      "tOffsetMs": 3200
+    } ]
+  }, {
+    "tStartMs": 273524,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 273534,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लगे।"
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " आखिर",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " गल्ले",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " करीब",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 275804,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 275814,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "₹1,65,000"
+    } ]
+  }, {
+    "tStartMs": 277724,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 277734,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जमा"
+    }, {
+      "utf8": " हुए।",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " लगा",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " चल",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " निकला",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 280164,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 280174,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " बस",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " कमाई",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " कमाई",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " लेकिन",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 282644,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 282654,
+    "dDurationMs": 5420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "असली"
+    }, {
+      "utf8": " हकीकत",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " तब",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " सामने",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " आई",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2440
+    } ]
+  }, {
+    "tStartMs": 285244,
+    "dDurationMs": 2830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 285254,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खर्चों"
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " हिसाब",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " जोड़ा",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " गया।",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " आटा,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " सूजी,",
+      "tOffsetMs": 2180
+    } ]
+  }, {
+    "tStartMs": 288064,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 288074,
+    "dDurationMs": 6280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रिफाइंड"
+    }, {
+      "utf8": " तेल",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " तलने",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " बड़ा",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 290744,
+    "dDurationMs": 3610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 290754,
+    "dDurationMs": 6760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पैसा"
+    }, {
+      "utf8": " गया।",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " रोज",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " ताजा",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " आलू,",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " मटर,",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " धनिया,",
+      "tOffsetMs": 2760
+    } ]
+  }, {
+    "tStartMs": 294344,
+    "dDurationMs": 3170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 294354,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पुदीना,"
+    }, {
+      "utf8": " नींबू,",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " इमली,",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " गुड़",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2320
+    }, {
+      "utf8": " मसालों",
+      "tOffsetMs": 2520
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2960
+    } ]
+  }, {
+    "tStartMs": 297504,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 297514,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बिल"
+    }, {
+      "utf8": " बढ़ता",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " गया।",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " जगह",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " किराया",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " सेटअप",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 300144,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 300154,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चार्ज,"
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " केन,",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " डिस्पोजेबल",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " प्लेट",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 302424,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 302434,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्लास,"
+    }, {
+      "utf8": " लाइट",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " हेल्पर",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " मजदूरी",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 304744,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 304754,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जुड़ती"
+    }, {
+      "utf8": " गई",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " सबसे",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " बड़ा",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " नुकसान",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " वहां",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " हुआ",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 307344,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 307354,
+    "dDurationMs": 5760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जहां"
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 25",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " 30",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " गोलगप्पे",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " खाने",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2520
+    } ]
+  }, {
+    "tStartMs": 310024,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 310034,
+    "dDurationMs": 5520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बाद"
+    }, {
+      "utf8": " आधा",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " अधूरा",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " मसाला",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " प्लेटों",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 313104,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 313114,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में"
+    }, {
+      "utf8": " छोड़कर",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " चले",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " जाते",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " थे।",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " पूरे",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 315544,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 315554,
+    "dDurationMs": 6360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "महीने"
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " आमदनी",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " कच्चा",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " माल,",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " तेल,",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 318464,
+    "dDurationMs": 3450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 318474,
+    "dDurationMs": 5680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मसाले,"
+    }, {
+      "utf8": " किराया,",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " पानी,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " पैकिंग",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2680
+    }, {
+      "utf8": " बर्बादी",
+      "tOffsetMs": 2960
+    } ]
+  }, {
+    "tStartMs": 321904,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 321914,
+    "dDurationMs": 6160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "का"
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " घटाया",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " हाथ",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " बचे",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " सिर्फ",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 324144,
+    "dDurationMs": 3930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 324154,
+    "dDurationMs": 6720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "₹19,000"
+    }, {
+      "utf8": " वो",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " रात",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " कमर",
+      "tOffsetMs": 2640
+    }, {
+      "utf8": " तोड़",
+      "tOffsetMs": 3000
+    }, {
+      "utf8": " मेहनत",
+      "tOffsetMs": 3320
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 3720
+    } ]
+  }, {
+    "tStartMs": 328064,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 328074,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "थकान"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " बाद।",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " परेशान",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " गया",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " इतनी",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 330864,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 330874,
+    "dDurationMs": 4720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "भीड़"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " बावजूद",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " जेब",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " खास",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " पैसा",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " क्यों",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 333424,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 333434,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नहीं"
+    }, {
+      "utf8": " बच",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " रहा?",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " परेशान",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " होकर",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1720
+    } ]
+  }, {
+    "tStartMs": 335584,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 335594,
+    "dDurationMs": 5880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पुराने"
+    }, {
+      "utf8": " बाजार",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " उस",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " कोने",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " गया",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " जहां",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 338464,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 338474,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रतनलाल"
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " पानीपुरी",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " चाट",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " ठेला",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " पिछले",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 341464,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 341474,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "12"
+    }, {
+      "utf8": " सालों",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " चल",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " था।",
+      "tOffsetMs": 1180
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " रतनलाल",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 343824,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 343834,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ठेले"
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " पानीपुरी",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 346824,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 346834,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मिलती"
+    }, {
+      "utf8": " थी",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " लेकिन",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " उनके",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " पास",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " हमेशा",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " रहती",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 349104,
+    "dDurationMs": 2730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 349114,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "थी"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " बेहद",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " स्थिर",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " था।",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 2440
+    } ]
+  }, {
+    "tStartMs": 351824,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 351834,
+    "dDurationMs": 5440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "को"
+    }, {
+      "utf8": " नमस्ते",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " किया,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " अपना",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " पूरा",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " हिसाब",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " बताया",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 354424,
+    "dDurationMs": 2850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 354434,
+    "dDurationMs": 4720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पूछा"
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " मैं",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " दे",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " हूं,",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 357264,
+    "dDurationMs": 1890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 357274,
+    "dDurationMs": 2400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आ"
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 80
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " फिर",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " मेरे",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " हाथ",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " पैसा",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " क्यों",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 359144,
+    "dDurationMs": 530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 359154,
+    "dDurationMs": 3120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नहीं"
+    }, {
+      "utf8": " रुक",
+      "tOffsetMs": 80
+    }, {
+      "utf8": " रहा?",
+      "tOffsetMs": 280
+    } ]
+  }, {
+    "tStartMs": 359664,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 359674,
+    "dDurationMs": 5560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चाचा",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " रतनलाल",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " हल्की",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " मुस्कान",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 362264,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 362274,
+    "dDurationMs": 5241,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "को"
+    }, {
+      "utf8": " समझाया",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " बेटा",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " नाम",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 2240
+    }, {
+      "utf8": " आंख",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 365224,
+    "dDurationMs": 2291,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 365234,
+    "dDurationMs": 5161,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बंद"
+    }, {
+      "utf8": " करके",
+      "tOffsetMs": 241
+    }, {
+      "utf8": " परोसोगे",
+      "tOffsetMs": 521
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1161
+    }, {
+      "utf8": " गल्ला",
+      "tOffsetMs": 1361
+    }, {
+      "utf8": " कभी",
+      "tOffsetMs": 1801
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 2081
+    } ]
+  }, {
+    "tStartMs": 367505,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 367515,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "भरेगा।"
+    }, {
+      "utf8": " इस",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " साथ-साथ",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " छह",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 370385,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 370395,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पक्के"
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " चलते",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " हैं।",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 372545,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 372555,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पहला"
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " बताया,",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " केमिस्ट्री",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 374825,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 374835,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तीखेपन"
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " संतुलन।",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " उन्होंने",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " कहा",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " लोग",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 377385,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 377395,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पानीपुरी"
+    }, {
+      "utf8": " खाने",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " आते",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " चटपटे",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " तीखे",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 380185,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 380195,
+    "dDurationMs": 5440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "स्वाद"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " लिए,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " लेकिन",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " सिर्फ",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " हल्का",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 382505,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 382515,
+    "dDurationMs": 5680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खट्टा"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " मीठा",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " होगा",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " इंसान",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " 30",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2440
+    }, {
+      "utf8": " 35",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 385625,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 385635,
+    "dDurationMs": 5840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "गोलगप्पे"
+    }, {
+      "utf8": " आराम",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " खा",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " जाएगा।",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " इसके",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " उलट",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 388185,
+    "dDurationMs": 3290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 388195,
+    "dDurationMs": 6360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पुदीना,"
+    }, {
+      "utf8": " धनिया,",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " हरी",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " मिर्च,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " जीरा,",
+      "tOffsetMs": 2240
+    }, {
+      "utf8": " काला",
+      "tOffsetMs": 2920
+    } ]
+  }, {
+    "tStartMs": 391465,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 391475,
+    "dDurationMs": 6560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नमक,"
+    }, {
+      "utf8": " हींग",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " खटाई",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " संतुलन",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " ऐसा",
+      "tOffsetMs": 2320
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2640
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2880
+    } ]
+  }, {
+    "tStartMs": 394545,
+    "dDurationMs": 3490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 394555,
+    "dDurationMs": 6720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पानी"
+    }, {
+      "utf8": " तीखा,",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " चटपटा",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " तीक्ष्ण",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " 12",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 3240
+    } ]
+  }, {
+    "tStartMs": 398025,
+    "dDurationMs": 3250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 398035,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "16"
+    }, {
+      "utf8": " पानीपुरी",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " खाते",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2240
+    }, {
+      "utf8": " तीव्रता",
+      "tOffsetMs": 2360
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2920
+    } ]
+  }, {
+    "tStartMs": 401265,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 401275,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पेट"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " तालू",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " दोनों",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " भर",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " जाते",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " हैं।",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 2520
+    } ]
+  }, {
+    "tStartMs": 404025,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 404035,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पानी"
+    }, {
+      "utf8": " बनाने",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " लागत",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " बेहद",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " कम",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " होती",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 406305,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 406315,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पानी,"
+    }, {
+      "utf8": " मसाले",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " जड़ी",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " बूटियों",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 409065,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 409075,
+    "dDurationMs": 4880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनुपात"
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " बड़ा",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " बर्तन",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " तैयार",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 411625,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 411635,
+    "dDurationMs": 4720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खर्च"
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " कम",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " आता",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " जबकि",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " यही",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 413945,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 413955,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्राहक"
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " संतुष्टि",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " देता",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 416345,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 416355,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दूसरा"
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " बताया,",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " मटर",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 418545,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 418555,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनुपात"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " फिलिंग",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " समझ।",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 421185,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 421195,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "गोलगप्पे"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " खूब",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " सारा",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " मसाला",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " ठूंस",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 423865,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 423875,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रहा"
+    }, {
+      "utf8": " था,",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " जिससे",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " कच्चे",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " माल",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " लागत",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " तेजी",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 426305,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 426315,
+    "dDurationMs": 5560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बढ़"
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " थी।",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " समझाया",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " उबले",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 428705,
+    "dDurationMs": 3170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 428715,
+    "dDurationMs": 5840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "के"
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " उबले",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " मटर",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " चने",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " अनुपात",
+      "tOffsetMs": 2480
+    }, {
+      "utf8": " रखा",
+      "tOffsetMs": 2880
+    } ]
+  }, {
+    "tStartMs": 431865,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 431875,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाए"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " मसाले",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " हिसाब",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " बैलेंस",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 434545,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 434555,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "किया"
+    }, {
+      "utf8": " जाए",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " पीस",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " पूरा",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " आता",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 436985,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 436995,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " फूड",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " कॉस्ट",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " काबू",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " रहती",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 439185,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 439195,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ज्यादा"
+    }, {
+      "utf8": " भरने",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " गोलगप्पा",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " टूटता",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 441785,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 441795,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सामान"
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " ज्यादा",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " होता",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " तीसरा",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 444145,
+    "dDurationMs": 3150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 444155,
+    "dDurationMs": 5780,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "था"
+    }, {
+      "utf8": " गोलगप्पे",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " आकार",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " कुरकुरापन।",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 2780
+    } ]
+  }, {
+    "tStartMs": 447285,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 447295,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बड़ा"
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " पतला",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " गोलगप्पा",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " जल्दी",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 449925,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 449935,
+    "dDurationMs": 4520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "गल"
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " फिर",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " कच्चे",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " माल",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " खपत",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 452125,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 452135,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बढ़ाता"
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " साइज",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " तलने",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 454445,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 454455,
+    "dDurationMs": 5440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तापमान"
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " गोलगप्पा",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " कुरकुरा",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " रहता",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " है,",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " तेल",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 457085,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 457095,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कम"
+    }, {
+      "utf8": " सोखता",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " बाइट",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 2520
+    } ]
+  }, {
+    "tStartMs": 459885,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 459895,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनुभव"
+    }, {
+      "utf8": " मिलता",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " तलने",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " तेल",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 1880
+    } ]
+  }, {
+    "tStartMs": 462045,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 462055,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तापमान"
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " होता",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " पूरी",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " कम",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " तेल",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " पीती",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 464525,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 464535,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है।"
+    }, {
+      "utf8": " इससे",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " सेहत",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " लिहाज",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " बेहतर",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " रहता",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 466885,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 466895,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " तेल",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " बचता",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " चौथा",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 469365,
+    "dDurationMs": 2850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 469375,
+    "dDurationMs": 5520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चाचा"
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " बताया,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " असली",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " मुनाफा",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " साइड",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " आइटम",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 472205,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 472215,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कॉम्बो"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " उन्होंने",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " कहा",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2440
+    } ]
+  }, {
+    "tStartMs": 474885,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 474895,
+    "dDurationMs": 4760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनलिमिटेड"
+    }, {
+      "utf8": " पानीपुरी",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " असल",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 477205,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 477215,
+    "dDurationMs": 5760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ठेले"
+    }, {
+      "utf8": " तक",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " खींच",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " लाने",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " चुंबक",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 479645,
+    "dDurationMs": 3330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 479655,
+    "dDurationMs": 6120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आता"
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " उसके",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " दोस्त,",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " परिवार",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2760
+    }, {
+      "utf8": " साथी",
+      "tOffsetMs": 2960
+    } ]
+  }, {
+    "tStartMs": 482965,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 482975,
+    "dDurationMs": 6762,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "भी"
+    }, {
+      "utf8": " होते",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " हैं।",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " आप",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " मेनू",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " 40",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " ₹70",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 485765,
+    "dDurationMs": 3972,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 485775,
+    "dDurationMs": 7122,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "के"
+    }, {
+      "utf8": " बीच",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " दही",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " पूरी,",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " सेव",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " भेल",
+      "tOffsetMs": 2242
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 3002
+    }, {
+      "utf8": " पापड़ी",
+      "tOffsetMs": 3202
+    }, {
+      "utf8": " चाट",
+      "tOffsetMs": 3682
+    } ]
+  }, {
+    "tStartMs": 489727,
+    "dDurationMs": 3170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 489737,
+    "dDurationMs": 6080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जैसा"
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " दो",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " आकर्षक",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " आइटम",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " रखते",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2640
+    }, {
+      "utf8": " कई",
+      "tOffsetMs": 2960
+    } ]
+  }, {
+    "tStartMs": 492887,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 492897,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्राहक"
+    }, {
+      "utf8": " अनलिमिटेड",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " पूरी",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " बाद",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 2360
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 2640
+    } ]
+  }, {
+    "tStartMs": 495807,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 495817,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में"
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " प्लेट",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " चाट",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " ले",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " लेते",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " हैं।",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " उसी",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 498007,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 498017,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अतिरिक्त"
+    }, {
+      "utf8": " आइटम",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " असली",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " शुद्ध",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " मुनाफा",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 500447,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 500457,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "निकलता"
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " पांचवा",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " तैयारी",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 502367,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 502377,
+    "dDurationMs": 6320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रफ्तार"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " बर्बादी",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " रोक।",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " कहा",
+      "tOffsetMs": 2560
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2960
+    } ]
+  }, {
+    "tStartMs": 505567,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 505577,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "भीड़"
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " वक्त",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " चीज",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " वहीं",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " बैठकर",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " काटी",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 508687,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 508697,
+    "dDurationMs": 5240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "और"
+    }, {
+      "utf8": " मिलाई",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " जाएगी",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " ग्राहक",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " इंतजार",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 511047,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 511057,
+    "dDurationMs": 6240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "करते-करते"
+    }, {
+      "utf8": " थक",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " जाएंगे",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " धीमा",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " पड़ेगा।",
+      "tOffsetMs": 2520
+    } ]
+  }, {
+    "tStartMs": 513927,
+    "dDurationMs": 3370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 513937,
+    "dDurationMs": 6240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "शाम"
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " पहले",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " उबले",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " आलू,",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " मटर,",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 517287,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 517297,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चटनी"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " व्यवस्थित",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " तैयारी",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 2440
+    }, {
+      "utf8": " लेनी",
+      "tOffsetMs": 2640
+    } ]
+  }, {
+    "tStartMs": 520167,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 520177,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चाहिए।"
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " प्लेट",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " बेवजह",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " ज्यादा",
+      "tOffsetMs": 1920
+    } ]
+  }, {
+    "tStartMs": 522567,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 522577,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मसाला"
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " चटनी",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " डालकर",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " बर्बाद",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " होने",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " बचाना",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 525207,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 525217,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चाहिए"
+    }, {
+      "utf8": " क्योंकि",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " थोड़ा-थोड़ा",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " करके",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " रोज",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " फेंका",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 527887,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 527897,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "गया"
+    }, {
+      "utf8": " सामान",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " आखिर",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " बड़ा",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " नुकसान",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 530687,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 530697,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बनता"
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " छठा",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " नियम",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " मौसम",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2320
+    } ]
+  }, {
+    "tStartMs": 533167,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 533177,
+    "dDurationMs": 4840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हिसाब"
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " लचीलापन।",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " चाचा",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " समझाया",
+      "tOffsetMs": 1840
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 535727,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 535737,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "स्ट्रीट"
+    }, {
+      "utf8": " फूड",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " जैसा",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 538007,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 538017,
+    "dDurationMs": 4720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "होता।"
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " बारिश",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " होगी,",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " व्रत",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 540527,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 540537,
+    "dDurationMs": 4880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "त्यौहार"
+    }, {
+      "utf8": " होंगे",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " दिन",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " गर्मी",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " ज्यादा",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 542727,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 542737,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पड़ेगी,"
+    }, {
+      "utf8": " इसलिए",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " रोज",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " कमाई",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " हिस्सा",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 545407,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 545417,
+    "dDurationMs": 5120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अलग"
+    }, {
+      "utf8": " सुरक्षित",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " रखना",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " चाहिए",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " ताकि",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " बुरे",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " दिनों",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 548087,
+    "dDurationMs": 2450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 548097,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "या"
+    }, {
+      "utf8": " कम",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " बिक्री",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " वाले",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " दिनों",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " कच्चे",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " माल",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 550527,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 550537,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "और"
+    }, {
+      "utf8": " जगह",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " खर्च",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " चिंता",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " हो।",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " ने",
+      "tOffsetMs": 2360
+    } ]
+  }, {
+    "tStartMs": 553087,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 553097,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चाचा"
+    }, {
+      "utf8": " रतनलाल",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " इन",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " बातों",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " गंभीरता",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 555607,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 555617,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लिया"
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " अगले",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " हफ्ते",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " अपने",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 558007,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 558017,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बदलाव"
+    }, {
+      "utf8": " शुरू",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " किए।",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " उसने",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " मसाला",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 560407,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 560417,
+    "dDurationMs": 4560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तीखापन"
+    }, {
+      "utf8": " सुधारा,",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " आलू",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " मटर",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " अनुपात",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " संतुलित",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 563087,
+    "dDurationMs": 1890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 563097,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "किया,"
+    }, {
+      "utf8": " तलने",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " तापमान",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " ध्यान",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " दिया,",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 564967,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 564977,
+    "dDurationMs": 5520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "फालतू"
+    }, {
+      "utf8": " बर्बादी",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " रोकी",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " मेनू",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " दही",
+      "tOffsetMs": 2480
+    }, {
+      "utf8": " सेव",
+      "tOffsetMs": 2800
+    } ]
+  }, {
+    "tStartMs": 568087,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 568097,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पूरी"
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " आसान",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " विकल्प",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " जोड़ा।",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " कुछ",
+      "tOffsetMs": 2120
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 570487,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 570497,
+    "dDurationMs": 4320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हफ्तों"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " सूरज",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " फर्क",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " दिखने",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " लगा।",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 572527,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 572537,
+    "dDurationMs": 5160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ग्राहकों"
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " भीड़",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " पहले",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " जैसी",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " बनी",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 1920
+    } ]
+  }, {
+    "tStartMs": 574807,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 574817,
+    "dDurationMs": 5760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बल्कि"
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " फुर्ती",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " वजह",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2280
+    }, {
+      "utf8": " बेहतर",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 577687,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 577697,
+    "dDurationMs": 5960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हुई,"
+    }, {
+      "utf8": " लेकिन",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " पीछे",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " होने",
+      "tOffsetMs": 2440
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 580567,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 580577,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रिसाव"
+    }, {
+      "utf8": " काफी",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " हद",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " तक",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " रुक",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " चुका",
+      "tOffsetMs": 1760
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2320
+    }, {
+      "utf8": " महीने",
+      "tOffsetMs": 2560
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2920
+    } ]
+  }, {
+    "tStartMs": 583647,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 583657,
+    "dDurationMs": 5520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आखिर"
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " उसकी",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " बचत",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " पहले",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " मुकाबले",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": " कहीं",
+      "tOffsetMs": 2800
+    } ]
+  }, {
+    "tStartMs": 586767,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 586777,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ज्यादा"
+    }, {
+      "utf8": " सुरक्षित",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " रहने",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " लगी",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " दोस्तों",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " अगली",
+      "tOffsetMs": 2080
+    } ]
+  }, {
+    "tStartMs": 589167,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 589177,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बार"
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " आप",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " ठेले",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " बाहर",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " ₹50",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 2520
+    } ]
+  }, {
+    "tStartMs": 592047,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 592057,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अनलिमिटेड"
+    }, {
+      "utf8": " पानी",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " पूरी",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " बोर्ड",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " देखें",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 594527,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 594537,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "समझ"
+    }, {
+      "utf8": " जाइएगा",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " कि",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " वहां",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " जादू",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": " रहा,",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 597087,
+    "dDurationMs": 2850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 597097,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "वहां"
+    }, {
+      "utf8": " स्वाद",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " संतुलन,",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " सही",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " तैयारी",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 2560
+    } ]
+  }, {
+    "tStartMs": 599927,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 599937,
+    "dDurationMs": 2760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जमीनी"
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " गणित",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " खेल",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " चल",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 2040
+    }, {
+      "utf8": " है।",
+      "tOffsetMs": 2160
+    } ]
+  }, {
+    "tStartMs": 602287,
+    "dDurationMs": 410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 602297,
+    "dDurationMs": 745,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अगर"
+    }, {
+      "utf8": " आपको",
+      "tOffsetMs": 55
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 109
+    }, {
+      "utf8": " स्टोरी",
+      "tOffsetMs": 145
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 236
+    }, {
+      "utf8": " केस",
+      "tOffsetMs": 309
+    }, {
+      "utf8": " स्टडी",
+      "tOffsetMs": 345
+    } ]
+  }, {
+    "tStartMs": 602687,
+    "dDurationMs": 355,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 602697,
+    "dDurationMs": 655,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पसंद"
+    }, {
+      "utf8": " आई",
+      "tOffsetMs": 55
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 91
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 109
+    }, {
+      "utf8": " वीडियो",
+      "tOffsetMs": 127
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 182
+    }, {
+      "utf8": " लाइक",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " जरूर",
+      "tOffsetMs": 255
+    }, {
+      "utf8": " करें।",
+      "tOffsetMs": 309
+    } ]
+  }, {
+    "tStartMs": 603032,
+    "dDurationMs": 320,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 603042,
+    "dDurationMs": 673,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "उन"
+    }, {
+      "utf8": " दोस्तों",
+      "tOffsetMs": 37
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 91
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 110
+    }, {
+      "utf8": " शेयर",
+      "tOffsetMs": 146
+    }, {
+      "utf8": " करें",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 237
+    }, {
+      "utf8": " खुद",
+      "tOffsetMs": 255
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 291
+    } ]
+  }, {
+    "tStartMs": 603342,
+    "dDurationMs": 373,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 603352,
+    "dDurationMs": 2545,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "काम"
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 36
+    }, {
+      "utf8": " फूड",
+      "tOffsetMs": 54
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 90
+    }, {
+      "utf8": " शुरू",
+      "tOffsetMs": 163
+    }, {
+      "utf8": " करना",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " चाहते",
+      "tOffsetMs": 254
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 309
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 327
+    } ]
+  }, {
+    "tStartMs": 603705,
+    "dDurationMs": 2192,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 603715,
+    "dDurationMs": 2182,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ऐसी"
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 37
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 55
+    }, {
+      "utf8": " कहानियों",
+      "tOffsetMs": 91
+    }, {
+      "utf8": " व",
+      "tOffsetMs": 164
+    } ]
+  }, {
+    "tStartMs": 607888,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 607898,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "शेयर",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " करें",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " खुद",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " काम",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " या",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " फूड",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 610248,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 610258,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "शुरू"
+    }, {
+      "utf8": " करना",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " चाहते",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " ऐसी",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 612328,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 612338,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कहानियों"
+    }, {
+      "utf8": " व",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " बिजनेस",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " आइडियाज",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " चैनल",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 2240
+    } ]
+  }, {
+    "tStartMs": 614688,
+    "dDurationMs": 3850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 614698,
+    "dDurationMs": 3840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सब्सक्राइब"
+    }, {
+      "utf8": " करना",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " भूलें",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " धन्यवाद",
+      "tOffsetMs": 1480
+    } ]
+  } ]
+}

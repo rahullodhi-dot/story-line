@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Nirmala UI,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
+Style: Big,Segoe UI Black,190,&H0050C8F6,&H0050C8F6,&H00101010,&H96000000,0,0,0,0,100,100,2,0,1,9,5,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:05.18,Big,,0,0,0,,{\an5\pos(540,400)\fs200\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}100%
+Dialogue: 1,0:00:08.40,0:00:14.73,Big,,0,0,0,,{\an5\pos(540,400)\fs190\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}45
+Dialogue: 1,0:00:33.74,0:00:36.88,Big,,0,0,0,,{\an5\pos(540,400)\fs190\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}3000x
+Dialogue: 1,0:00:43.99,0:00:46.72,Big,,0,0,0,,{\an5\pos(540,400)\fs200\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}100%

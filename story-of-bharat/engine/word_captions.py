@@ -54,7 +54,7 @@ def align(timing, rec):
                 continue
             start = times[i0][1] if i0 >= 0 and times[i0] else t0
             gap = list(range(i0 + 1, i1))
-            lens = [max(1, len(norm(disp[g]))) for g in gap]
+            lens = [max(1, len(norm(disp[g])) or len(disp[g])) for g in gap]   # Devanagari words: count raw letters
             span, acc = max(0.05, t1 - start), 0
             for g, ln in zip(gap, lens):
                 s = start + span * acc / sum(lens); acc += ln
@@ -84,7 +84,7 @@ def esc(s):
     return s.replace("{", "(").replace("}", ")")
 
 
-def build_ass(words, path, W=1080, H=1920, y=1450, size=92, hl="&H0036D7FF&", mx=3):
+def build_ass(words, path, W=1080, H=1920, y=1450, size=92, hl="&H0036D7FF&", mx=3, font="Segoe UI Black", bold=0):
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -93,7 +93,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Segoe UI Black,{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
+Style: Cap,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,{bold},0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

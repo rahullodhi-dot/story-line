@@ -1,0 +1,91 @@
+{
+ "total_duration": 49.249,
+ "lead_in": 0.05,
+ "tail_out": 0.4,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "A forty lakh tax notice. For a pani puri seller.",
+   "vo": "A forty lakh tax notice. For a pani puri seller.",
+   "start": 0.05,
+   "end": 3.301
+  },
+  {
+   "id": 2,
+   "caption": "Want to know why? Forty lakh wasn't the tax. Reportedly, it's what customers paid him online, in just one year.",
+   "vo": "Want to know why? Forty lakh wasn't the tax. Reportedly, it's what customers paid him online, in just one year.",
+   "start": 3.551,
+   "end": 12.209
+  },
+  {
+   "id": 3,
+   "caption": "Every time you scan and pay, it leaves a record.",
+   "vo": "Every time you scan and pay, it leaves a record.",
+   "start": 12.459,
+   "end": 14.794
+  },
+  {
+   "id": 4,
+   "caption": "Cash leaves no trail. UPI does.",
+   "vo": "Cash leaves no trail. U P I does.",
+   "start": 15.044,
+   "end": 17.492
+  },
+  {
+   "id": 5,
+   "caption": "Sell goods worth over forty lakh a year, and you usually have to register for GST.",
+   "vo": "Sell goods worth over forty lakh a year, and you usually have to register for G S T.",
+   "start": 17.742,
+   "end": 23.301
+  },
+  {
+   "id": 6,
+   "caption": "The tax office reportedly saw he'd crossed that line.",
+   "vo": "The tax office reportedly saw he'd crossed that line.",
+   "start": 23.551,
+   "end": 26.809
+  },
+  {
+   "id": 7,
+   "caption": "But payments are not profit.",
+   "vo": "But payments are not profit.",
+   "start": 27.059,
+   "end": 28.845
+  },
+  {
+   "id": 8,
+   "caption": "And he wasn't alone. In July 2025, thousands of small traders in Karnataka got notices too.",
+   "vo": "And he wasn't alone. In July 2025, thousands of small traders in Karnataka got notices too.",
+   "start": 29.095,
+   "end": 36.307
+  },
+  {
+   "id": 9,
+   "caption": "Some put up signs: UPI not accepted.",
+   "vo": "Some put up signs: U P I not accepted.",
+   "start": 36.557,
+   "end": 39.611
+  },
+  {
+   "id": 10,
+   "caption": "So what does one cart really make?",
+   "vo": "So what does one cart really make?",
+   "start": 39.861,
+   "end": 41.604
+  },
+  {
+   "id": 11,
+   "caption": "At one stall in Bengaluru, about twenty-two thousand five hundred rupees a month, on paper.",
+   "vo": "At one stall in Bengaluru, about twenty-two thousand five hundred rupees a month, on paper.",
+   "start": 41.854,
+   "end": 47.507
+  },
+  {
+   "id": 12,
+   "caption": "But who gets to keep it?",
+   "vo": "But who gets to keep it?",
+   "start": 47.757,
+   "end": 48.849
+  }
+ ]
+}

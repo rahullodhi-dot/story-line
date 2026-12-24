@@ -1,0 +1,70 @@
+{
+ "title": "Damascus steel",
+ "takes": [
+  {
+   "take": "R",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The legendary steel of Damascus swords was not made in Damascus.",
+     "spoken": "The legendary steel of Damascus swords was not made in Damascus."
+    },
+    {
+     "id": 2,
+     "text": "Much of it began in a clay pot, in a South Indian village.",
+     "spoken": "Much of it began in a clay pot, in a South Indian village."
+    },
+    {
+     "id": 3,
+     "text": "Then its secret was lost, for more than two hundred years.",
+     "spoken": "Then its secret was lost, for more than two hundred years."
+    },
+    {
+     "id": 4,
+     "text": "A smith packs iron into a small clay pot.",
+     "spoken": "A smith packs iron into a small clay pot."
+    },
+    {
+     "id": 5,
+     "text": "Inside is a small cake of steel, about the size of a palm.",
+     "spoken": "Inside is a small cake of steel, about the size of a palm."
+    },
+    {
+     "id": 6,
+     "text": "The steel cakes went west, by sea.",
+     "spoken": "The steel cakes went west, by sea."
+    },
+    {
+     "id": 7,
+     "text": "The most common theory: they named them after the region's great market city.",
+     "spoken": "The most common theory: they named them after the region's great market city."
+    },
+    {
+     "id": 8,
+     "text": "Damascus.",
+     "spoken": "Damascus."
+    },
+    {
+     "id": 9,
+     "text": "The answer came in the 1990s.",
+     "spoken": "The answer came in the 1990s."
+    },
+    {
+     "id": 10,
+     "text": "Tiny traces of a metal called vanadium. As little as forty parts in a million.",
+     "spoken": "Tiny traces of a metal called vanadium. As little as forty parts in a million."
+    },
+    {
+     "id": 11,
+     "text": "Most likely, part of the secret was never in the smith's hands. It was in India's earth.",
+     "spoken": "Most likely, part of the secret was never in the smith's hands. It was in India's earth."
+    },
+    {
+     "id": 12,
+     "text": "The smiths of South India simply called it ukku. Steel.",
+     "spoken": "The smiths of South India simply called it ukku. Steel."
+    }
+   ]
+  }
+ ]
+}

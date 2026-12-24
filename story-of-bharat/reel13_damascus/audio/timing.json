@@ -1,0 +1,91 @@
+{
+ "total_duration": 47.05,
+ "lead_in": 0.05,
+ "tail_out": 0.3,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "The legendary steel of Damascus swords was not made in Damascus.",
+   "vo": "The legendary steel of Damascus swords was not made in Damascus.",
+   "start": 0.05,
+   "end": 4.28
+  },
+  {
+   "id": 2,
+   "caption": "Much of it began in a clay pot, in a South Indian village.",
+   "vo": "Much of it began in a clay pot, in a South Indian village.",
+   "start": 4.46,
+   "end": 8.505
+  },
+  {
+   "id": 3,
+   "caption": "Then its secret was lost, for more than two hundred years.",
+   "vo": "Then its secret was lost, for more than two hundred years.",
+   "start": 8.685,
+   "end": 12.394
+  },
+  {
+   "id": 4,
+   "caption": "A smith packs iron into a small clay pot.",
+   "vo": "A smith packs iron into a small clay pot.",
+   "start": 12.574,
+   "end": 15.344
+  },
+  {
+   "id": 5,
+   "caption": "Inside is a small cake of steel, about the size of a palm.",
+   "vo": "Inside is a small cake of steel, about the size of a palm.",
+   "start": 15.524,
+   "end": 19.791
+  },
+  {
+   "id": 6,
+   "caption": "The steel cakes went west, by sea.",
+   "vo": "The steel cakes went west, by sea.",
+   "start": 19.971,
+   "end": 22.409
+  },
+  {
+   "id": 7,
+   "caption": "The most common theory: they named them after the region's great market city.",
+   "vo": "The most common theory: they named them after the region's great market city.",
+   "start": 22.589,
+   "end": 27.275
+  },
+  {
+   "id": 8,
+   "caption": "Damascus.",
+   "vo": "Damascus.",
+   "start": 27.455,
+   "end": 28.36
+  },
+  {
+   "id": 9,
+   "caption": "The answer came in the 1990s.",
+   "vo": "The answer came in the 1990s.",
+   "start": 28.54,
+   "end": 30.662
+  },
+  {
+   "id": 10,
+   "caption": "Tiny traces of a metal called vanadium. As little as forty parts in a million.",
+   "vo": "Tiny traces of a metal called vanadium. As little as forty parts in a million.",
+   "start": 30.842,
+   "end": 36.423
+  },
+  {
+   "id": 11,
+   "caption": "Most likely, part of the secret was never in the smith's hands. It was in India's earth.",
+   "vo": "Most likely, part of the secret was never in the smith's hands. It was in India's earth.",
+   "start": 36.603,
+   "end": 42.574
+  },
+  {
+   "id": 12,
+   "caption": "The smiths of South India simply called it ukku. Steel.",
+   "vo": "The smiths of South India simply called it ukku. Steel.",
+   "start": 42.754,
+   "end": 46.75
+  }
+ ]
+}

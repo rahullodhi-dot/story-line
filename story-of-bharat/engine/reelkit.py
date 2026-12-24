@@ -3,7 +3,7 @@
 Usage from a reel folder:
     import reelkit
     reelkit.build(HERE, LINES, MAPS, "REEL11_Thali.mp4", stock_dir, hist_dir)
-LINES = [(caption, spoken, big_text, [visuals], optional big-text size)].
+LINES = [(caption, spoken, big_text, [visuals], optional big-text size, optional big-text y (380))].
 Visual helpers: V (Pexels video), I (image fit on blurred bg), M (map), C (image cover),
 T (text card on a dark background, drawn by a function in MAPS).
 Big text may carry ASS override tags; "\\N" is a line break.
@@ -38,7 +38,28 @@ def _run(cmd):
 def ease(k): return k * k * (3 - 2 * k)
 
 
-def build(HERE, LINES, MAPS, out_name, ST, HI):
+def punch_shake(fr, t, dur, fx):
+    """Fast zoom-in (punch) that settles over 0.5 s, and a short decaying screen shake, at given positions in a line."""
+    if not fx:
+        return fr
+    z, dx, dy = 1.0, 0.0, 0.0
+    for pos in fx.get("punch", ()):
+        u = t - pos * dur
+        if u >= 0:
+            z += 0.10 * min(1, u / 0.08) * (1 - 0.6 * min(1, max(0, u - 0.08) / 0.5))
+    for pos in fx.get("shake", ()):
+        u = t - pos * dur
+        if 0 <= u < 0.45:
+            a = 22 * np.exp(-u * 9)
+            dx += a * np.sin(u * 95); dy += a * 0.7 * np.cos(u * 77)
+    if z == 1.0 and dx == 0 and dy == 0:
+        return fr
+    M = np.float32([[z, 0, W / 2 * (1 - z) + dx], [0, z, H / 2 * (1 - z) + dy]])
+    return cv2.warpAffine(fr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+def build(HERE, LINES, MAPS, out_name, ST, HI, sfx=()):
+    """sfx: optional [(line number from 1, position inside the line 0-1, mono samples at 24 kHz)]."""
     LEAD, GAP, TAIL = 0.05, float(os.environ.get("GAP", "0.25")), float(os.environ.get("TAIL", "0.15"))
     TTS = os.environ.get("TTS", "eleven")
     SPEED = os.environ.get("SPEED", "1.1" if TTS == "eleven" else "1.08")
@@ -49,9 +70,9 @@ def build(HERE, LINES, MAPS, out_name, ST, HI):
 
     # ---------- 1 voice
     spoken = [l[1] or l[0] for l in LINES]
-    json.dump(spoken, open(os.path.join(B, "lines.json"), "w"))
+    json.dump(spoken, open(os.path.join(B, "lines.json"), "w", encoding="utf-8"), ensure_ascii=False)
     if TTS == "eleven":
-        _run([PY, os.path.join(ENG, "tts_eleven.py"), os.path.join(B, "lines.json"), B, "", "", SPEED])
+        _run([PY, os.path.join(ENG, "tts_eleven.py"), os.path.join(B, "lines.json"), B, os.environ.get("VOICE", ""), "", SPEED])
     else:
         _run([PY, os.path.join(ENG, "tts.py"), os.path.join(B, "lines.json"), B, "bm_george", "en-gb", SPEED])
 
@@ -69,6 +90,11 @@ def build(HERE, LINES, MAPS, out_name, ST, HI):
         parts.append(np.zeros(int(pad * sr), np.float32)); t += pad
     total = t
     sf.write(os.path.join(B, "narration.wav"), np.concatenate(parts), sr)
+    mix = np.concatenate(parts)                      # voice + soft sounds; captions still read the clean narration
+    for li, k, snd in sfx:
+        s0 = int((segs[li - 1]["start"] + k * (segs[li - 1]["end"] - segs[li - 1]["start"])) * sr)
+        snd = np.asarray(snd, np.float32)[:len(mix) - s0]; mix[s0:s0 + len(snd)] += snd
+    sf.write(os.path.join(B, "voice_sfx.wav"), np.clip(mix, -1, 1), sr)
     timing = {"total_duration": round(total, 3), "lead_in": LEAD, "tail_out": TAIL, "segments": segs}
     json.dump(timing, open(os.path.join(B, "timing.json"), "w"), indent=1)
     print(f"narration {total:.2f}s")
@@ -158,14 +184,18 @@ def build(HERE, LINES, MAPS, out_name, ST, HI):
         p = subprocess.Popen([FFMPEG, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
                               "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+        fx = l[6] if len(l) > 6 else {}        # {"punch": [pos 0-1, ...], "shake": [pos 0-1, ...]} inside the line
+        fi = 0
         for j, v in enumerate(vis):
             n = cuts[j + 1] - cuts[j]
             if v[0] == "vid": gen = vid_frames(v[1], v[2], v[3], v[4], n)
             elif v[0] == "img": gen = img_frames(v[1], v[2], v[3], n)
             elif v[0] == "cover": gen = cover_frames(v[1], v[2], v[3], n)
             else: gen = map_frames(v[1], n)
+            vg = 0.8 + 0.2 * vig if v[0] == "map" else vig      # drawn scenes: lighter dark corners
             for fr in gen:
-                p.stdin.write((fr.astype(np.float32) * vig).astype(np.uint8).tobytes())
+                fr = punch_shake(fr, fi / FPS, n_line / FPS, fx); fi += 1
+                p.stdin.write((fr.astype(np.float32) * vg).astype(np.uint8).tobytes())
         p.stdin.close(); p.wait()
         print("shot", i + 1, n_line, "frames", [v[1] for v in vis])
 
@@ -174,7 +204,7 @@ def build(HERE, LINES, MAPS, out_name, ST, HI):
     open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
     raw = os.path.join(B, "raw.mp4")
     _run([FFMPEG, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-          "-i", os.path.join(B, "narration.wav"), "-stream_loop", "-1", "-i", MUSIC,
+          "-i", os.path.join(B, "voice_sfx.wav"), "-stream_loop", "-1", "-i", MUSIC,
           "-filter_complex",
           f"[2:a]loudnorm=I=-20,volume={MUSIC_VOL},afade=t=in:d=0.3[m0];[1:a]asplit[v][sc];"
           "[m0][sc]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=300[m];"
@@ -183,9 +213,10 @@ def build(HERE, LINES, MAPS, out_name, ST, HI):
 
     # ---------- 5 captions + big text
     ass = os.path.join(B, "caps.ass")
-    words = wc.align(timing, wc.recognise(os.path.join(B, "narration.wav")))
+    HINDI = os.environ.get("LANG_CAPS") == "hi"     # Hindi: no Whisper match, words timed by letter share inside each line
+    words = wc.align(timing, [] if HINDI else wc.recognise(os.path.join(B, "narration.wav")))
     json.dump(words, open(os.path.join(B, "caps.words.json"), "w"), indent=1)
-    wc.build_ass(words, ass, W, H, y=1480, size=88)
+    wc.build_ass(words, ass, W, H, y=1480, size=88, **({"font": "Nirmala UI", "bold": -1} if HINDI else {}))
     big_style = "Style: Big,Segoe UI Black,190,&H0050C8F6,&H0050C8F6,&H00101010,&H96000000,0,0,0,0,100,100,2,0,1,9,5,5,40,40,0,1\n"
     txt = open(ass, encoding="utf-8").read().replace("\n\n[Events]", "\n" + big_style + "\n[Events]")
     ev = []
@@ -197,9 +228,16 @@ def build(HERE, LINES, MAPS, out_name, ST, HI):
         n = max(len(re.sub(r"\{[^}]*\}", "", x)) for x in l[2].split("\\N"))
         size = l[4] if len(l) > 4 else (190 if n <= 5 else (150 if n <= 9 else (112 if n <= 16 else 96)))
         ev.append(f"Dialogue: 1,{wc.t_ass(s)},{wc.t_ass(e)},Big,,0,0,0,,"
-                  r"{\an5\pos(540,380)\fs" + str(size) + r"\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}" + l[2])
+                  r"{\an5\pos(540," + str(l[5] if len(l) > 5 else 380) + r")\fs" + str(size) + r"\fscx112\fscy112\t(0,160,\fscx100\fscy100)\fad(0,120)}" + l[2])
     open(ass, "w", encoding="utf-8").write(txt + "\n".join(ev) + "\n")
     final = os.path.join(OUT, out_name)
-    wc.burn(raw, ass, final)
+    if HINDI:   # libass breaks Devanagari shaping: burn only the big text with ASS, captions with PIL + raqm
+        t_ = open(ass, encoding="utf-8").read().split("\n")
+        open(ass, "w", encoding="utf-8").write("\n".join(l for l in t_ if ",Cap,," not in l))
+        wc.burn(raw, ass, final)
+        import hindi_caps  # NO_CAPS=1 keeps only the big text
+        if not os.environ.get("NO_CAPS"): hindi_caps.burn(final, words, final)
+    else:
+        wc.burn(raw, ass, final)
     print("DONE", final, f"{total:.2f}s")
     return final

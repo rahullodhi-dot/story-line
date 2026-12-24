@@ -1,0 +1,119 @@
+{
+ "total_duration": 49.677,
+ "lead_in": 0.05,
+ "tail_out": 0.4,
+ "segments": [
+  {
+   "id": 1,
+   "caption": "Did you know India's first Christmas cake had no brandy in it?",
+   "vo": "Did you know India's first Christmas cake had no brandy in it?",
+   "start": 0.05,
+   "end": 2.967
+  },
+  {
+   "id": 2,
+   "caption": "Want to know why?",
+   "vo": "Want to know why?",
+   "start": 3.217,
+   "end": 4.101
+  },
+  {
+   "id": 3,
+   "caption": "December 1883. Thalassery, on Kerala's spice coast.",
+   "vo": "December 1883. Thalassery, on Kerala's spice coast.",
+   "start": 4.351,
+   "end": 8.776
+  },
+  {
+   "id": 4,
+   "caption": "A British planter, Murdoch Brown, runs a cinnamon estate nearby.",
+   "vo": "A British planter, Murdoch Brown, runs a cinnamon estate nearby.",
+   "start": 9.026,
+   "end": 13.517
+  },
+  {
+   "id": 5,
+   "caption": "He comes back from England with a plum cake.",
+   "vo": "He comes back from England with a plum cake.",
+   "start": 13.767,
+   "end": 15.537
+  },
+  {
+   "id": 6,
+   "caption": "He takes it to a local baker, Mambally Bapu.",
+   "vo": "He takes it to a local baker, Mambally Bapu.",
+   "start": 15.787,
+   "end": 18.385
+  },
+  {
+   "id": 7,
+   "caption": "Bapu bakes bread and biscuits. But never a cake like this.",
+   "vo": "Bapu bakes bread and biscuits. But never a cake like this.",
+   "start": 18.635,
+   "end": 22.996
+  },
+  {
+   "id": 8,
+   "caption": "Brown lists what goes in it.",
+   "vo": "Brown lists what goes in it.",
+   "start": 23.246,
+   "end": 24.664
+  },
+  {
+   "id": 9,
+   "caption": "Flour, sugar, dried fruit... and French brandy.",
+   "vo": "Flour, sugar, dried fruit... and French brandy.",
+   "start": 24.914,
+   "end": 28.102
+  },
+  {
+   "id": 10,
+   "caption": "But in Thalassery, there's no French brandy.",
+   "vo": "But in Thalassery, there's no French brandy.",
+   "start": 28.352,
+   "end": 30.536
+  },
+  {
+   "id": 11,
+   "caption": "So Bapu makes his own.",
+   "vo": "So Bapu makes his own.",
+   "start": 30.786,
+   "end": 32.319
+  },
+  {
+   "id": 12,
+   "caption": "A brew of cashew fruit and Kerala bananas.",
+   "vo": "A brew of cashew fruit and Kerala bananas.",
+   "start": 32.569,
+   "end": 35.208
+  },
+  {
+   "id": 13,
+   "caption": "Brown loves it, and reportedly orders a dozen more.",
+   "vo": "Brown loves it, and reportedly orders a dozen more.",
+   "start": 35.458,
+   "end": 38.799
+  },
+  {
+   "id": 14,
+   "caption": "That's why, it's said, India's first Christmas cake was soaked in a Kerala brew.",
+   "vo": "That's why, it's said, India's first Christmas cake was soaked in a Kerala brew.",
+   "start": 39.049,
+   "end": 43.471
+  },
+  {
+   "id": 15,
+   "caption": "Today, plum cake sells across India every December.",
+   "vo": "Today, plum cake sells across India every December.",
+   "start": 43.721,
+   "end": 46.76
+  },
+  {
+   "id": 16,
+   "caption": "And Bapu's bakery in Thalassery is still open.",
+   "vo": "And Bapu's bakery in Thalassery is still open.",
+   "start": 47.01,
+   "end": 49.277
+  }
+ ]
+}
